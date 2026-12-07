@@ -213,6 +213,7 @@
       <tr><td>Real player loop</td><td><span class="tag t-act">In progress</span></td><td>New Game loads 13 packages and initialises World (AI Lua/navigation/strategy/paths), 116 midground drawables, 451 primitives, real player and active camera; first frame in progress</td></tr>
       <tr><td>Missions / combat</td><td><span class="tag t-act">In progress</span></td><td>GM02 A01–A13, T01–T06B, Ped behaviour, NPC instance pool, target selection wired; damage resolution/death-retry/mission progression pending</td></tr>
       <tr><td>Save / Extras effects</td><td><span class="tag t-act">In progress</span></td><td>SVE01 base wired; full load / NewGameFromExistingSlot / delete UI pending</td></tr>
+    <tr><td>deko3d backend / direct paths</td><td><span class="tag t-act">In progress</span></td><td>Direct mesh commands, NVDEC raw-surface pass-through and NXPK static batching wired; build 22 on SD, on-device validation pending</td></tr>
     </tbody>
   </table>
 </section>
@@ -256,7 +257,9 @@
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
-    <div class="tl">
+      <div class="tl">
+    <div class="ev"><div class="d">2026-12-06 · deko3d backend</div><h4>deko3d backend and direct paths</h4>
+      <p class="dim">New deko3d rendering backend: direct mesh commands (PROTO_FEATURE_DEKO_DIRECT_DRAW), NVDEC raw-surface pass-through (skips av_hwframe_transfer_data), NXPK static-geometry batching and GPU direct paths; build 22 (deko3d/NVK) written to SD, on-device validation pending.</p></div>
   <div class="tl">
     <div class="ev"><div class="d">2026-12-03 · Package K–R</div><h4>Work resumed after handoff: player Motion / AI / HUD / water</h4>
       <p class="dim">Source commits resume: Package L–R merges with PE-verified 18 player Motion conditions, AI script retirement convergence, transformSlot, faction/gender/targetAngle HUD, Billboard/Tracer snapshot clearing and water wiring.</p></div>
@@ -293,7 +296,7 @@
 <section class="wrap pad">
   <h2 class="h2"><span class="n">06</span> Tech stack</h2>
   <div class="stack">
-    <span>C11</span><span>Vulkan 1.2+</span><span>mesa-switch NVK 26.2.4</span><span>libnx</span>
+    <span>C11</span><span>Vulkan 1.2+</span><span>mesa-switch NVK 26.2.4</span><span>deko3d (static geometry/direct)</span><span>libnx</span>
     <span>FFmpeg (avcodec/swscale)</span><span>Lua 5.1</span><span>ARM64 / NEON</span>
     <span>CMake + devkitA64</span><span>ASan / UBSan</span>
   </div>
