@@ -173,8 +173,8 @@
   <h2 class="h2"><span class="n">01</span> 已接通的原生实现</h2>
   <p class="sub">全部为运行在 Switch 上的真实代码路径；原版数据只读。状态以当前构建为准。</p>
   <div class="grid g3">
-    <div class="card"><span class="k">RENDERER</span><h3><i></i>Vulkan NVK 渲染器</h3>
-      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对，575 draws、42 纹理、63 材质，30/60/VSync 与 Off/FSR 呈现。</p></div>
+    <div class="card"><span class="k">RENDERER</span><h3><i></i>Vulkan NVK + deko3d 渲染器</h3>
+      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对；NVK 与 deko3d 双后端，NXPK 静态几何批处理、直接 mesh 命令、NVDEC 原表面直传；30/60/VSync 与 Off/FSR 呈现。</p></div>
     <div class="card"><span class="k">WORLD</span><h3><i></i>世界与流送</h3>
       <p>Startup 包、城区资源、StreamDriver、任务槽与包生命周期；真实包声明与触发区。</p></div>
     <div class="card"><span class="k">PHYSICS</span><h3><i></i>碰撞与布娃娃</h3>
