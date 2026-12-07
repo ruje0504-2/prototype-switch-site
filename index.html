@@ -211,6 +211,7 @@
       <tr><td>真实玩家闭环</td><td><span class="tag t-act">进行中</span></td><td>New Game 收齐 13 包并初始化 World（AI Lua/导航/策略/路径）、116 中景 Drawable、451 图元、真实玩家与活动相机；首帧推进中</td></tr>
       <tr><td>任务 / 战斗</td><td><span class="tag t-act">进行中</span></td><td>GM02 A01–A13、T01–T06B、Ped 行为、NPC 实例池、目标选择已接；伤害结算/死亡重试/任务推进待接</td></tr>
       <tr><td>存档 / Extras 效果</td><td><span class="tag t-act">进行中</span></td><td>SVE01 基础已接；完整载入/NewGameFromExistingSlot/删除 UI 待接</td></tr>
+    <tr><td>deko3d 后端 / 直传</td><td><span class="tag t-act">进行中</span></td><td>直接 mesh 命令、NVDEC 原表面直传、NXPK 静态批已接；第 22 版已写卡，实机未验收</td></tr>
     </tbody>
   </table>
 </section>
@@ -254,7 +255,9 @@
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
-    <div class="tl">
+      <div class="tl">
+    <div class="ev"><div class="d">2026-12-06 · deko3d 后端</div><h4>deko3d 后端与直传路径</h4>
+      <p class="dim">新增 deko3d 渲染后端：直接 mesh 命令（PROTO_FEATURE_DEKO_DIRECT_DRAW）、NVDEC 原表面直传（跳过 av_hwframe_transfer_data）、NXPK 静态几何批处理与 GPU 直传；第 22 版 deko3d/NVK 已写卡，实机尚未验收。</p></div>
   <div class="tl">
     <div class="ev"><div class="d">2026-12-03 · Package K–R</div><h4>交接后恢复推进：玩家 Motion / AI / HUD / 水体</h4>
       <p class="dim">源码恢复提交：Package L–R 合并，PE 验证的玩家 Motion 条件 18 项、AI 脚本退休链收敛、transformSlot、阵营/性别/targetAngle HUD、Billboard/Tracer 快照清理与水接线。</p></div>
@@ -291,7 +294,7 @@
 <section class="wrap pad">
   <h2 class="h2"><span class="n">06</span> 技术栈</h2>
   <div class="stack">
-    <span>C11</span><span>Vulkan 1.2+</span><span>mesa-switch NVK 26.2.4</span><span>libnx</span>
+    <span>C11</span><span>Vulkan 1.2+</span><span>mesa-switch NVK 26.2.4</span><span>deko3d（静态几何/直传）</span><span>libnx</span>
     <span>FFmpeg (avcodec/swscale)</span><span>Lua 5.1</span><span>ARM64 / NEON</span>
     <span>CMake + devkitA64</span><span>ASan / UBSan</span>
   </div>
