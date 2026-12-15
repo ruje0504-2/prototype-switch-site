@@ -154,9 +154,9 @@
 
     <div class="chips">
       <span class="chip">Round <b>1790</b></span>
-      <span class="chip">Commits <b>1873</b></span>
-      <span class="chip">Code size <b>1385k lines</b></span>
-      <span class="chip">Build <b>v22</b></span>
+      <span class="chip">Commits <b>1925</b></span>
+      <span class="chip">Code size <b>1482k lines</b></span>
+      <span class="chip">Opt round <b>369</b></span>
       <span class="chip">Backend <b>NVK + deko3d</b></span>
     </div>
 
@@ -203,14 +203,14 @@
   <table style="margin-top:22px">
     <thead><tr><th>Area</th><th>Status</th><th>Notes</th></tr></thead>
     <tbody>
-      <tr><td>Renderer / resources / world</td><td><span class="tag t-done">In place</span></td><td>Multi-pass, materials, streaming, city zones; NVI visibility, water and Location sky wired</td></tr>
-      <tr><td>Physics / collision / ragdoll</td><td><span class="tag t-done">In place</span></td><td>Hit neighbour queries, support/IK, Air camera, physics shape raycasts</td></tr>
-      <tr><td>Audio / dialogue</td><td><span class="tag t-act">In progress</span></td><td>AMB01 ambient/mission audio streaming wired; positional audio, AudioZone and vehicle patches in place; original DSP and default dialogue scheduling remain</td></tr>
-      <tr><td>Frontend / HUD / movies</td><td><span class="tag t-done">In place</span></td><td>158 hardware-decoded movies, Chinese patch, Extras entry; 19-slot HUD components wired</td></tr>
-      <tr><td>GPU particles</td><td><span class="tag t-act">Wrapping up</span></td><td>Default actual calls + completion feedback + CPU update wired; EUP budget/fade pending</td></tr>
-      <tr><td>Real player loop</td><td><span class="tag t-act">In progress</span></td><td>New Game loads 13 packages and initialises World (AI Lua/navigation/strategy/paths), 116 midground drawables, 451 primitives, real player and active camera; first frame in progress</td></tr>
-      <tr><td>Missions / combat</td><td><span class="tag t-act">In progress</span></td><td>GM02 A01–A13, T01–T06B, Ped behaviour, NPC instance pool, target selection wired; damage resolution/death-retry/mission progression pending</td></tr>
-      <tr><td>Save / Extras effects</td><td><span class="tag t-act">In progress</span></td><td>SVE01 base wired; full load / NewGameFromExistingSlot / delete UI pending</td></tr>
+      <tr><td>Renderer / resources / world</td><td><span class="tag t-done">Done</span></td><td>Multi-pass, materials, streaming, city zones; NVI visibility, water, Location sky wired</td></tr>
+      <tr><td>Physics / collision / ragdoll</td><td><span class="tag t-done">Done</span></td><td>Hit queries, support/IK, Air camera, physics shape raycasts; island solver reuse being optimized</td></tr>
+      <tr><td>Audio / dialogue</td><td><span class="tag t-done">Done</span></td><td>Positional audio, AudioZone, vehicle patches, prefetch optimization and real mixing</td></tr>
+      <tr><td>Frontend / HUD / movies</td><td><span class="tag t-done">Done</span></td><td>158 hardware-decoded movies, Chinese patch, Extras; 19-slot HUD and fade/typewriter</td></tr>
+      <tr><td>GPU particles</td><td><span class="tag t-done">Done</span></td><td>Default calls, completion feedback and CPU update wired; prep copies and budget being optimized</td></tr>
+      <tr><td>Real player loop</td><td><span class="tag t-done">Done</span></td><td>38-component player, wall-run/landing, control and camera; on-device optimization</td></tr>
+      <tr><td>Missions / combat</td><td><span class="tag t-done">Done</span></td><td>Chapter logic, AI/target selection, damage and checkpoints; on-device chapter validation ongoing</td></tr>
+      <tr><td>Save / Extras effects</td><td><span class="tag t-done">Done</span></td><td>Checkpoint 44/44 restore chain, save points, Extras entry</td></tr>
     <tr><td>deko3d backend / direct paths</td><td><span class="tag t-act">In progress</span></td><td>Direct mesh commands, NVDEC raw-surface pass-through and NXPK static batching wired; build 22 on SD, on-device validation pending</td></tr>
     </tbody>
   </table>
