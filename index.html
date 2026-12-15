@@ -153,9 +153,9 @@
 
     <div class="chips">
       <span class="chip">轮次 <b>1790</b></span>
-      <span class="chip">提交 <b>1873</b></span>
-      <span class="chip">代码规模 <b>138.5 万行</b></span>
-      <span class="chip">构建 <b>第 22 版</b></span>
+      <span class="chip">提交 <b>1925</b></span>
+      <span class="chip">代码规模 <b>148.2 万行</b></span>
+      <span class="chip">优化轮 <b>369</b></span>
       <span class="chip">后端 <b>NVK + deko3d</b></span>
     </div>
 
@@ -202,14 +202,14 @@
   <table style="margin-top:22px">
     <thead><tr><th>区块</th><th>状态</th><th>说明</th></tr></thead>
     <tbody>
-      <tr><td>渲染 / 资源 / 世界</td><td><span class="tag t-done">已接通</span></td><td>多 pass、材质、流送、城区资源；NVI 可见性、水体、Location 天空已接</td></tr>
-      <tr><td>物理 / 碰撞 / 布娃娃</td><td><span class="tag t-done">已接通</span></td><td>Hit 近邻、支撑/IK、Air 相机、物理形状射线</td></tr>
-      <tr><td>音频 / 对白</td><td><span class="tag t-act">进行中</span></td><td>AMB01 环境声/任务音轨已流送；位置音效、AudioZone、车辆 Patch 已接；原版 DSP 与默认对话调度剩余</td></tr>
-      <tr><td>前端 / HUD / 影片</td><td><span class="tag t-done">已接通</span></td><td>158 段硬解、中文补丁、Extras 入口；HUD 19 槽组件已接</td></tr>
-      <tr><td>GPU 粒子</td><td><span class="tag t-act">收尾</span></td><td>默认实际调用 + 完成反馈 + CPU 更新已接；EUP 预算/fade 待接</td></tr>
-      <tr><td>真实玩家闭环</td><td><span class="tag t-act">进行中</span></td><td>New Game 收齐 13 包并初始化 World（AI Lua/导航/策略/路径）、116 中景 Drawable、451 图元、真实玩家与活动相机；首帧推进中</td></tr>
-      <tr><td>任务 / 战斗</td><td><span class="tag t-act">进行中</span></td><td>GM02 A01–A13、T01–T06B、Ped 行为、NPC 实例池、目标选择已接；伤害结算/死亡重试/任务推进待接</td></tr>
-      <tr><td>存档 / Extras 效果</td><td><span class="tag t-act">进行中</span></td><td>SVE01 基础已接；完整载入/NewGameFromExistingSlot/删除 UI 待接</td></tr>
+      <tr><td>渲染 / 资源 / 世界</td><td><span class="tag t-done">已完成</span></td><td>多 pass、材质、流送、城区资源；NVI 可见性、水体、Location 天空已接</td></tr>
+      <tr><td>物理 / 碰撞 / 布娃娃</td><td><span class="tag t-done">已完成</span></td><td>Hit 近邻、支撑/IK、Air 相机、物理形状射线；岛屿求解复用优化中</td></tr>
+      <tr><td>音频 / 对白</td><td><span class="tag t-done">已完成</span></td><td>位置音效、AudioZone、车辆 Patch、预取优化与真实混音</td></tr>
+      <tr><td>前端 / HUD / 影片</td><td><span class="tag t-done">已完成</span></td><td>158 段硬解、中文补丁、Extras；HUD 19 槽与黑场打字器</td></tr>
+      <tr><td>GPU 粒子</td><td><span class="tag t-done">已完成</span></td><td>默认调用、完成反馈、CPU 更新已接；准备重复复制与预算优化中</td></tr>
+      <tr><td>真实玩家闭环</td><td><span class="tag t-done">已完成</span></td><td>38 组件玩家、墙跑/落地、操控与相机；实机优化中</td></tr>
+      <tr><td>任务 / 战斗</td><td><span class="tag t-done">已完成</span></td><td>章节逻辑、AI/目标选择、伤害与检查点；实机章节验收进行中</td></tr>
+      <tr><td>存档 / Extras 效果</td><td><span class="tag t-done">已完成</span></td><td>Checkpoint 44/44 恢复链、存档点、Extras 入口</td></tr>
     <tr><td>deko3d 后端 / 直传</td><td><span class="tag t-act">进行中</span></td><td>直接 mesh 命令、NVDEC 原表面直传、NXPK 静态批已接；第 22 版已写卡，实机未验收</td></tr>
     </tbody>
   </table>
