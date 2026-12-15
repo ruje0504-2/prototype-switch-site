@@ -210,7 +210,7 @@
       <tr><td>真实玩家闭环</td><td><span class="tag t-done">已完成</span></td><td>38 组件玩家、墙跑/落地、操控与相机；实机优化中</td></tr>
       <tr><td>任务 / 战斗</td><td><span class="tag t-done">已完成</span></td><td>章节逻辑、AI/目标选择、伤害与检查点；实机章节验收进行中</td></tr>
       <tr><td>存档 / Extras 效果</td><td><span class="tag t-done">已完成</span></td><td>Checkpoint 44/44 恢复链、存档点、Extras 入口</td></tr>
-    <tr><td>deko3d 后端 / 直传</td><td><span class="tag t-act">进行中</span></td><td>直接 mesh 命令、NVDEC 原表面直传、NXPK 静态批已接；第 22 版已写卡，实机未验收</td></tr>
+    <tr><td>deko3d 后端 / 直传</td><td><span class="tag t-act">优化中</span></td><td>直接 mesh 命令、NVDEC 原表面直传、NXPK 静态批已接；第 22 版已写卡，实机未验收</td></tr>
     </tbody>
   </table>
 </section>
@@ -255,6 +255,9 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
       <div class="tl">
+  <div class="tl">
+    <div class="ev"><div class="d">2026-12-15 · 高效轮 352–369</div><h4>Switch 性能与稳定性优化</h4>
+      <p class="dim">纹理流送与回收、音频预取、影片帧缓冲、模型/材质常驻、穿插角色动画并批、四核任务优先级、物理岛求解复用；减少粒子准备复制；移除内置 FPS 后验证全动态配置与外部呈现计数；第 22 版后多轮真机复测。</p></div>
   <div class="tl">
     <div class="ev"><div class="d">2026-12-11 · R1766–1790</div><h4>全游戏章节 / deko3d 快路径 / 实机修复</h4>
       <p class="dim">G02 全章节补 Checkpoint 44/44 内存恢复链与 GOH/Lua 重映射；G03–G10 升级商店、任务目标、用户暂停、Consume、手持/载具开火、Mother/终章弹药；Pack 3A/3B/5/6/7/8 动作与节点大批闭合；deko3d Wave 9–12（直传、Maxwell RT 无损压缩、FastZ 并行录制、精确 VS 视锥剔除）；100 NPC 同屏、GPU 蒙皮 512 实例；实机闪退与 NPC 动作异常根治。</p></div>
