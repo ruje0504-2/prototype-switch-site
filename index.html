@@ -224,17 +224,21 @@
     <div class="card"><span class="k">STEP 2</span><h3><i></i>放置数据</h3>
       <p>把正版 PC 版资源按说明解包到 SD 的 <span class="mono">game/</span> 目录，影片放入 <span class="mono">game/Movies</span>。</p></div>
     <div class="card"><span class="k">STEP 3</span><h3><i></i>运行</h3>
-      <p>将 <span class="mono">prototype-runtime.nro</span> 放入 <span class="mono">switch/</span>，从 HBL 启动；仅适配手柄。</p></div>
+      <p>安装 <span class="mono">直装 NSP</span>（需自制系统环境）；仅适配手柄。</p></div>
   </div>
   <p class="fine" style="margin-top:14px">当前构建默认 GPU 蒙皮，可在构建时用 <span class="mono">PROTO_GPU_SKINNING=OFF</span> 切回 CPU 蒙皮。</p>
-  <p class="fine" style="margin-top:6px">后续将提供 <b style="color:var(--bone)">NRO</b> 与 <b style="color:var(--bone)">直装 NSP</b>（需要自己有游戏）两种形式——<b style="color:var(--blood)">还未推出，敬请期待</b>。</p>
+  <p class="fine" style="margin-top:6px">发布形式为 <b style="color:var(--bone)">直装 NSP</b>（需自备正版游戏数据）。</p>
+  <div class="cta" style="margin-top:14px">
+    <a class="btn primary" href="#" data-drive="gdrive">Google Drive <small>NSP</small></a>
+    <a class="btn" href="#" data-drive="baidu">百度网盘 <small>NSP</small></a>
+  </div>
 </section>
 
 <section class="wrap pad" id="faq">
   <h2 class="h2"><span class="n">04</span> 常见问题</h2>
 
   <details open><summary>需要什么游戏数据？会附带资源吗？</summary>
-    <p>不会附带。本项目只分发自制代码（NRO），运行需要你自己拥有的正版 PC 版《虐杀原形》资源。发布包中不包含任何原版游戏文件。</p></details>
+    <p>不会附带。本项目只分发自制代码（直装 NSP），运行需要你自己拥有的正版 PC 版《虐杀原形》资源。发布包中不包含任何原版游戏文件。</p></details>
 
   <details><summary>为什么不做 DLSS / 光追 / FSR2？</summary>
     <p>Switch 的 Tegra X1 没有 tensor core、没有 RT core，也没有 FP8 / cooperative matrix / <span class="mono">VK_NV_cuda_kernel_launch</span>，硬件光追与 DLSS 快路径都不成立；DLSS 5 本身也不是超分。FSR2/3 需要运动向量与历史缓冲，成本高于收益，目前使用 FSR1 RCAS + 渲染分辨率档位。</p></details>
@@ -246,7 +250,7 @@
     <p>不是。它是 ARM64 原生程序：自写 Vulkan 渲染器、自写资源解析、自写游戏逻辑，直接读原版数据。与 Wine/Box64/FEX 的兼容层方案完全不同。</p></details>
 
   <details><summary>会公开源码吗？会出 PC 版吗？</summary>
-    <p>源码<b>有可能</b>在后续发布，但取决于图形后端：如果切换到 <b>NVN</b>（任天堂专有图形 API，受 NDA 约束），源码就<b>无法公开</b>；当前后端是 Vulkan NVK。PC 版不在计划内。分发形式为 Switch 用的 NRO 构建。</p></details>
+    <p>源码<b>有可能</b>在后续发布，但取决于图形后端：如果切换到 <b>NVN</b>（任天堂专有图形 API，受 NDA 约束），源码就<b>无法公开</b>；当前后端是 Vulkan NVK + deko3d。PC 版不在计划内。分发形式为 Switch 用的直装 NSP。</p></details>
 
   <details><summary>合法吗？</summary>
     <p>项目只包含自行编写的代码与工具，不包含原版游戏资源，也不绕过任何正版校验。你需要合法拥有游戏。项目与 Activision / Radical Entertainment 无关。</p></details>
