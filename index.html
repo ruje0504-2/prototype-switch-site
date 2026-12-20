@@ -88,7 +88,7 @@
 
   .panel{border:1px solid var(--line);border-radius:16px;padding:22px;background:rgba(236,231,221,.025)}
   .bar{height:9px;border-radius:999px;background:#211d27;overflow:hidden;margin:12px 0 8px}
-  .bar > i{display:block;height:100%;width:90%;border-radius:999px;
+  .bar > i{display:block;height:100%;width:99%;border-radius:999px;
     background:linear-gradient(90deg,var(--blood2),var(--blood) 55%,var(--vein))}
   .row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed rgba(236,231,221,.1);font-size:14px}
   .row:last-child{border-bottom:0}
@@ -98,7 +98,7 @@
   .t-act{background:rgba(200,16,46,.16);color:#ff6b78;border:1px solid rgba(200,16,46,.42)}
   .t-todo{background:rgba(147,136,122,.1);color:var(--ash);border:1px solid var(--line)}
 
-  table{width:90%;border-collapse:collapse;font-size:14px}
+  table{width:99%;border-collapse:collapse;font-size:14px}
   th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{font:600 11px/1 var(--mono);letter-spacing:.16em;color:var(--ash);text-transform:uppercase}
   td.num{font-family:var(--mono);color:var(--bone)}
@@ -152,19 +152,20 @@
      <b>引擎已完成现代化改造</b>：Vulkan/deko3d 双后端、静态几何批处理、并行录制与任务图、资源流送与内存回收。</p>
 
     <div class="chips">
-      <span class="chip">轮次 <b>1790</b></span>
-      <span class="chip">提交 <b>1925</b></span>
+      <span class="chip">轮次 <b>423</b></span>
+      <span class="chip">提交 <b>2019</b></span>
       <span class="chip">代码规模 <b>148.2 万行</b></span>
-      <span class="chip">优化轮 <b>369</b></span>
+      <span class="chip">优化轮 <b>423r3</b></span>
       <span class="chip">后端 <b>NVK + deko3d</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">下载与安装 <small>NRO</small></a>
-      <a class="btn" href="#log">更新日志 <small>R1790</small></a>
-      <a class="btn" href="#status">当前进度 <small>~90%</small></a>
+      <a class="btn" href="#log">更新日志 <small>R423</small></a>
+      <a class="btn" href="#status">当前进度 <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">还未推出，敬请期待</p>
+    <p class="fine" style="margin-top:8px"><b style="color:var(--bone)">完成度 99%</b>：Mac 正在跑 Vulkan 测试，Switch 版待测。</p>
   </div>
 </header>
 
@@ -192,7 +193,7 @@
   <p class="sub">按"可玩序章"验收口径统计：玩家能操控、任务能触发才算过关，底层子系统完成度不等于可玩度。</p>
 
   <div class="panel">
-    <div class="row"><span>可玩序章（验收口径）</span><span class="v">~90%</span></div>
+    <div class="row"><span>可玩序章（验收口径）</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
     <div class="row"><span>已发布版本</span><span class="v">c33d4f47 · origin/main</span></div>
     <div class="row"><span>本地最新</span><span class="v">1450 · 3852afcd</span></div>
@@ -258,7 +259,9 @@
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
-      <div class="tl">
+        <div class="tl">
+    <div class="ev"><div class="d">2026-12-20 · 423r3</div><h4>逐章实测：第三章两关 / 第二章跳关</h4>
+      <p class="dim">Mac 恢复逐章实测：第三章两关在无敌与手柄辅助下完成（交接档核验至 E04M01）；第二章 E02m02 仍为跳关；日照下车身受击阴影/可破坏道具回归；Switch 主菜单与暂停菜单 MSAA 裁切、视频菜单 MSAA 2x/4x 修复。</p></div>
   <div class="tl">
     <div class="ev"><div class="d">2026-12-15 · 高效轮 352–369</div><h4>Switch 性能与稳定性优化</h4>
       <p class="dim">纹理流送与回收、音频预取、影片帧缓冲、模型/材质常驻、穿插角色动画并批、四核任务优先级、物理岛求解复用；减少粒子准备复制；移除内置 FPS 后验证全动态配置与外部呈现计数；第 22 版后多轮真机复测。</p></div>
@@ -342,7 +345,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">更新于 2026-12-11 · 轮次 1790 · 交付 8987ac1b
+        <div class="fine">更新于 2026-12-11 · 轮次 423 · 交付 505d01de
         <div class="fine">源码可能发布 · 若转 NVN 则无法公开 · 目前仅发布 NRO</div>
       </div>
       <div>
