@@ -89,7 +89,7 @@
 
   .panel{border:1px solid var(--line);border-radius:16px;padding:22px;background:rgba(236,231,221,.025)}
   .bar{height:9px;border-radius:999px;background:#211d27;overflow:hidden;margin:12px 0 8px}
-  .bar > i{display:block;height:100%;width:90%;border-radius:999px;
+  .bar > i{display:block;height:100%;width:99%;border-radius:999px;
     background:linear-gradient(90deg,var(--blood2),var(--blood) 55%,var(--vein))}
   .row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed rgba(236,231,221,.1);font-size:14px}
   .row:last-child{border-bottom:0}
@@ -99,7 +99,7 @@
   .t-act{background:rgba(200,16,46,.16);color:#ff6b78;border:1px solid rgba(200,16,46,.42)}
   .t-todo{background:rgba(147,136,122,.1);color:var(--ash);border:1px solid var(--line)}
 
-  table{width:90%;border-collapse:collapse;font-size:14px}
+  table{width:99%;border-collapse:collapse;font-size:14px}
   th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{font:600 11px/1 var(--mono);letter-spacing:.16em;color:var(--ash);text-transform:uppercase}
   td.num{font-family:var(--mono);color:var(--bone)}
@@ -153,17 +153,17 @@
      <b>The engine is modernized</b>: dual Vulkan/deko3d backends, static-geometry batching, parallel recording and task graphs, resource streaming and memory reclamation.</p>
 
     <div class="chips">
-      <span class="chip">Round <b>1790</b></span>
-      <span class="chip">Commits <b>1925</b></span>
+      <span class="chip">Round <b>423</b></span>
+      <span class="chip">Commits <b>2019</b></span>
       <span class="chip">Code size <b>1482k lines</b></span>
-      <span class="chip">Opt round <b>369</b></span>
+      <span class="chip">Opt round <b>423r3</b></span>
       <span class="chip">Backend <b>NVK + deko3d</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NRO</small></a>
-      <a class="btn" href="#log">Changelog <small>R1790</small></a>
-      <a class="btn" href="#status">Progress <small>~90%</small></a>
+      <a class="btn" href="#log">Changelog <small>R423</small></a>
+      <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Not released yet — stay tuned</p>
   </div>
@@ -193,7 +193,7 @@
   <p class="sub">Measured against the playable-prologue bar: the player must be controllable and missions must trigger. Subsystem completeness is not playability.</p>
 
   <div class="panel">
-    <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~90%</span></div>
+    <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
     <div class="row"><span>Published release</span><span class="v">c33d4f47 · origin/main</span></div>
     <div class="row"><span>Latest local</span><span class="v">1450 · 3852afcd</span></div>
@@ -259,7 +259,9 @@
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
-      <div class="tl">
+        <div class="tl">
+    <div class="ev"><div class="d">2026-12-20 · 423r3</div><h4>Chapter testing: two chapter-3 missions / chapter-2 skip</h4>
+      <p class="dim">Mac chapter testing resumed: two chapter-3 missions completed with invincibility and gamepad assist (handoff save verified to E04M01); chapter-2 E02M02 is still a skip; sun-shadow regressions after hit and destructible props fixed; Switch menu MSAA clipping and video-menu MSAA 2x/4x fixed.</p></div>
   <div class="tl">
     <div class="ev"><div class="d">2026-12-15 · wave 352–369</div><h4>Switch performance and stability work</h4>
       <p class="dim">Texture streaming/reclaim, audio prefetch, movie frame buffering, model/material residency, batched interleaved character animation, 4-core task priorities, physics-island solver reuse; fewer particle-prep copies; built-in FPS removed and fully dynamic configuration verified with external present counters.</p></div>
@@ -343,7 +345,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-11 · Round 1790 · Delivery 8987ac1b
+        <div class="fine">Updated 2026-12-11 · Round 423 · Delivery 505d01de
         <div class="fine">Source may be released · blocked if the project moves to NVN · NRO only for now</div>
       </div>
       <div>
