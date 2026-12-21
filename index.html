@@ -326,7 +326,7 @@
   <table>
     <thead><tr><th>角色</th><th>实际模型</th><th>分工</th><th>边界</th></tr></thead>
     <tbody>
-      <tr><td>主代理（本地 Codex）</td><td class="num">gpt-6-astra / max</td><td>默认序章世界/玩家/相机/物理/任务集成；共享图/工厂/GameRuntime；最终验收与 NRO</td><td>不整包外包；只派可独立验收的模块</td></tr>
+      <tr><td>主代理（本地 Codex）</td><td class="num">gpt-6-astra / max</td><td>默认序章世界/玩家/相机/物理/任务集成；共享图/工厂/GameRuntime；最终验收与 NSP 交付</td><td>不整包外包；只派可独立验收的模块</td></tr>
       <tr><td>本地 Claude</td><td class="num">Opus 5.5（medium/high/max）</td><td>小任务：单文件模块、工具/测试、小范围审查</td><td>与远端 Claude 文件/接口互斥，同一包只派一端</td></tr>
       <tr><td>远端 Claude</td><td class="num">Opus 5.5 / Fable 5.1（max，SSH CLI）</td><td>复杂独立模块：GM02 战斗 CPU、PVIS 可见性、SVE 存档、行人/目标选择等</td><td>只推指定分支；拒绝终态后新建会话，不重派</td></tr>
       <tr><td>Kimi Code</td><td class="num">k3.1-pro</td><td>独立模块实现与深入审查，可接续已终态代理的剩余工作</td><td>不改 Git/账号/配置/防休眠</td></tr>
@@ -351,11 +351,11 @@
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
         <div class="fine">更新于 2026-12-11 · 轮次 423 · 交付 505d01de
-        <div class="fine">源码可能发布 · 若转 NVN 则无法公开 · 目前仅发布 NRO</div>
+        <div class="fine">源码可能发布 · 若转 NVN 则无法公开 · 目前以直装 NSP 发布</div>
       </div>
       <div>
         <div class="fine">渲染：mesa-switch NVK · 平台：libnx · 视频：FFmpeg</div>
-        <div class="fine">分发：NRO 构建（不含任何游戏资源）</div>
+        <div class="fine">分发：直装 NSP（自带游戏数据）</div>
       </div>
     </div>
   </div>
