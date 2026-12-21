@@ -148,7 +148,7 @@
     <div class="eyebrow">Native Horizon Port · Vulkan NVK / deko3d</div>
     <h1 class="title">虐杀原形<small>PROTOTYPE — NATIVE SWITCH REIMPLEMENTATION</small></h1>
     <p class="lede">
-      不是模拟器，不是兼容层，<b>也不是静态重编译</b>——把 2009 年的 <b>Radical D3D9 引擎</b>逐函数逆向，用 <b>C11</b> 重新实现成 ARM64 原生 NRO，直接读取原版游戏数据。<b>渲染双后端</b>：mesa-switch Vulkan NVK 与 deko3d（NXPK 静态几何批处理、直接 mesh 命令、NVDEC 原表面直传）。
+      不是模拟器，不是兼容层，<b>也不是静态重编译</b>——把 2009 年的 <b>Radical D3D9 引擎</b>逐函数逆向，用 <b>C11</b> 重新实现成 ARM64 原生程序。<b>渲染双后端</b>：mesa-switch Vulkan NVK 与 deko3d。
      <b>引擎已完成现代化改造</b>：Vulkan/deko3d 双后端、静态几何批处理、并行录制与任务图、资源流送与内存回收。</p>
 
     <div class="chips">
@@ -160,7 +160,7 @@
     </div>
 
     <div class="cta">
-      <a class="btn primary" href="#install">下载与安装 <small>NRO</small></a>
+      <a class="btn primary" href="#install">下载与安装 <small>NSP</small></a>
       <a class="btn" href="#log">更新日志 <small>R423</small></a>
       <a class="btn" href="#status">当前进度 <small>~99%</small></a>
     </div>
@@ -174,7 +174,7 @@
   <p class="sub">全部为运行在 Switch 上的真实代码路径；原版数据只读。状态以当前构建为准。</p>
   <div class="grid g3">
     <div class="card"><span class="k">RENDERER</span><h3><i></i>Vulkan NVK + deko3d 渲染器</h3>
-      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对；NVK 与 deko3d 双后端，NXPK 静态几何批处理、直接 mesh 命令、NVDEC 原表面直传；30/60/VSync 与 Off/FSR 呈现。</p></div>
+      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对；NVK 与 deko3d 双后端，NXPK 静态几何批处理；30/60/VSync 与 Off/FSR 呈现。</p></div>
     <div class="card"><span class="k">WORLD</span><h3><i></i>世界与流送</h3>
       <p>Startup 包、城区资源、StreamDriver、任务槽与包生命周期；真实包声明与触发区。</p></div>
     <div class="card"><span class="k">PHYSICS</span><h3><i></i>碰撞与布娃娃</h3>
@@ -211,35 +211,41 @@
       <tr><td>真实玩家闭环</td><td><span class="tag t-done">已完成</span></td><td>38 组件玩家、墙跑/落地、操控与相机；实机优化中</td></tr>
       <tr><td>任务 / 战斗</td><td><span class="tag t-done">已完成</span></td><td>章节逻辑、AI/目标选择、伤害与检查点；实机章节验收进行中</td></tr>
       <tr><td>存档 / Extras 效果</td><td><span class="tag t-done">已完成</span></td><td>Checkpoint 44/44 恢复链、存档点、Extras 入口</td></tr>
-    <tr><td>deko3d 后端 / 直传</td><td><span class="tag t-act">优化中</span></td><td>直接 mesh 命令、NVDEC 原表面直传、NXPK 静态批已接；第 22 版已写卡，实机未验收</td></tr>
+    <tr><td>deko3d 后端</td><td><span class="tag t-done">已完成</span></td><td>静态几何 NXPK 批处理；性能优化中</td></tr>
     </tbody>
   </table>
 </section>
 
 <section class="wrap pad" id="install">
   <h2 class="h2"><span class="n">03</span> 安装</h2>
-  <p class="sub">需要一台可运行自制程序的 Switch，以及你自备的正版 PC 版游戏数据。</p>
+  <p class="sub">需要一台可运行自制程序的 Switch；直装 NSP <b>自带游戏数据</b>。</p>
   <div class="grid g3">
     <div class="card"><span class="k">STEP 1</span><h3><i></i>准备主机</h3>
-      <p>Atmosphère 环境，microSD 卡；本项目不包含任何游戏本体或资源文件。</p></div>
-    <div class="card"><span class="k">STEP 2</span><h3><i></i>放置数据</h3>
-      <p>把正版 PC 版资源按说明解包到 SD 的 <span class="mono">game/</span> 目录，影片放入 <span class="mono">game/Movies</span>。</p></div>
+      <p>Atmosphère 环境，microSD 卡。</p></div>
+    <div class="card"><span class="k">STEP 2</span><h3><i></i>安装</h3>
+      <p>安装 <span class="mono">直装 NSP</span>，自带游戏数据（中英文）。</p></div>
     <div class="card"><span class="k">STEP 3</span><h3><i></i>运行</h3>
-      <p>安装 <span class="mono">直装 NSP</span>（需自制系统环境）；仅适配手柄。</p></div>
+      <p>从主界面启动；仅适配手柄。</p></div>
   </div>
   <p class="fine" style="margin-top:14px">当前构建默认 GPU 蒙皮，可在构建时用 <span class="mono">PROTO_GPU_SKINNING=OFF</span> 切回 CPU 蒙皮。</p>
-  <p class="fine" style="margin-top:6px">发布形式为 <b style="color:var(--bone)">直装 NSP</b>（需自备正版游戏数据）。</p>
+  <p class="fine" style="margin-top:6px">发布形式为 <b style="color:var(--bone)">直装 NSP</b>（自带游戏数据）。</p>
   <div class="cta" style="margin-top:14px">
-    <a class="btn primary" href="#" data-drive="gdrive">Google Drive <small>NSP</small></a>
-    <a class="btn" href="#" data-drive="baidu">百度网盘 <small>NSP</small></a>
+    <a class="btn primary" href="#" data-drive="gdrive" aria-label="Google Drive"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3h8l6 10.5h-8z"/><path d="M8 3 2 13.5l4 6.5 6-10.5z"/><path d="M14 10.5 18.5 18h-13l4-7.5z"/></svg> Google Drive</a>
+    <a class="btn" href="#" data-drive="baidu" aria-label="百度网盘"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 18h11a3.5 3.5 0 0 0 .4-6.98A5.5 5.5 0 0 0 7.2 9.6 4.2 4.2 0 0 0 6.5 18z"/></svg> 百度网盘</a>
   </div>
 </section>
 
 <section class="wrap pad" id="faq">
   <h2 class="h2"><span class="n">04</span> 常见问题</h2>
 
-  <details open><summary>需要什么游戏数据？会附带资源吗？</summary>
-    <p>不会附带。本项目只分发自制代码（直装 NSP），运行需要你自己拥有的正版 PC 版《虐杀原形》资源。发布包中不包含任何原版游戏文件。</p></details>
+  <details open><summary>会附带游戏数据吗？</summary>
+    <p>会。直装 NSP 自带游戏数据（中英文），无需另行解包 PC 资源。</p></details>
+
+  <details><summary>作弊码？</summary>
+    <p><b style="color:var(--bone)">↑↑↑↑↑↑↑↑</b>（方向键上 × 8）——无敌模式。</p></details>
+
+  <details><summary>汉化补丁出处？</summary>
+    <p>中文覆盖包来源：<a href="https://b23.tv/QYtzGD3" target="_blank" rel="noopener">え源太子の的个人空间 - 哔哩哔哩</a></p></details>
 
   <details><summary>为什么不做 DLSS / 光追 / FSR2？</summary>
     <p>Switch 的 Tegra X1 没有 tensor core、没有 RT core，也没有 FP8 / cooperative matrix / <span class="mono">VK_NV_cuda_kernel_launch</span>，硬件光追与 DLSS 快路径都不成立；DLSS 5 本身也不是超分。FSR2/3 需要运动向量与历史缓冲，成本高于收益，目前使用 FSR1 RCAS + 渲染分辨率档位。</p></details>
@@ -254,7 +260,7 @@
     <p>源码<b>有可能</b>在后续发布，但取决于图形后端：如果切换到 <b>NVN</b>（任天堂专有图形 API，受 NDA 约束），源码就<b>无法公开</b>；当前后端是 Vulkan NVK + deko3d。PC 版不在计划内。分发形式为 Switch 用的直装 NSP。</p></details>
 
   <details><summary>合法吗？</summary>
-    <p>项目只包含自行编写的代码与工具，不包含原版游戏资源，也不绕过任何正版校验。你需要合法拥有游戏。项目与 Activision / Radical Entertainment 无关。</p></details>
+    <p>直装 NSP 自带游戏数据；请确保你合法拥有游戏。项目与 Activision / Radical Entertainment 无关。</p></details>
 </section>
 
 <section class="wrap pad" id="log">
