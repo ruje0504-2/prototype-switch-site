@@ -241,17 +241,11 @@
   <details open><summary>What game data do I need? Are assets included?</summary>
     <p>Game data is included. The direct-install NSP ships with the game data (Chinese and English); no separate PC unpacking is needed.</p></details>
 
-  <details><summary>Why no DLSS / ray tracing / FSR2?</summary>
-    <p>Tegra X1 has no tensor cores, no RT cores and no FP8 / cooperative-matrix / <span class="mono">VK_NV_cuda_kernel_launch</span>. Hardware ray tracing and the DLSS fast path are impossible, and DLSS 5 is not an upscaler anyway. FSR2/3 need motion vectors and history buffers, which cost more than they give here; we use FSR1 RCAS plus render-resolution tiers.</p></details>
-
   <details><summary>Is this an emulator or Wine?</summary>
     <p>No. It is a native ARM64 program: a custom Vulkan renderer, custom resource parsers and custom game logic reading the original data. Unlike Wine / Box64 / FEX compatibility layers.</p></details>
 
   <details><summary>Will the source be released? Is a PC version planned?</summary>
     <p>The source <b>may</b> be released later, depending on the graphics backend: if the project switches to <b>NVN</b> (Nintendo's proprietary graphics API, subject to NDA), the source <b>cannot be published</b>. The current backend is Vulkan NVK. A PC version is not planned; distribution is a direct-install NSP for Switch.</p></details>
-
-  <details><summary>Is this legal?</summary>
-    <p>The direct-install NSP ships with game data; please make sure you legally own the game. Not affiliated with Activision or Radical Entertainment.</p></details>
 
   <details><summary>Cheat code?</summary>
     <p><b style="color:var(--bone)">↑↑↑↑↑↑↑↑</b> (press Up × 8) — invincibility mode.</p></details>
