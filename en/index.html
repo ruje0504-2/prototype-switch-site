@@ -244,9 +244,6 @@
   <details><summary>Why no DLSS / ray tracing / FSR2?</summary>
     <p>Tegra X1 has no tensor cores, no RT cores and no FP8 / cooperative-matrix / <span class="mono">VK_NV_cuda_kernel_launch</span>. Hardware ray tracing and the DLSS fast path are impossible, and DLSS 5 is not an upscaler anyway. FSR2/3 need motion vectors and history buffers, which cost more than they give here; we use FSR1 RCAS plus render-resolution tiers.</p></details>
 
-  <details><summary>Why isn't it 60 FPS?</summary>
-    <p>30–120 FPS on device. Numbers come from device logs and are not a performance promise.</p></details>
-
   <details><summary>Is this an emulator or Wine?</summary>
     <p>No. It is a native ARM64 program: a custom Vulkan renderer, custom resource parsers and custom game logic reading the original data. Unlike Wine / Box64 / FEX compatibility layers.</p></details>
 
