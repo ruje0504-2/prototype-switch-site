@@ -154,7 +154,7 @@
 
     <div class="chips">
       <span class="chip">Round <b>423</b></span>
-      <span class="chip">Commits <b>2019</b></span>
+      <span class="chip">Commits <b>2030</b></span>
       <span class="chip">Code size <b>1512k lines</b></span>
       <span class="chip">Opt round <b>423r3</b></span>
       <span class="chip">Backend <b>NVK + deko3d</b></span>
@@ -211,21 +211,21 @@
       <tr><td>Real player loop</td><td><span class="tag t-done">Done</span></td><td>38-component player, wall-run/landing, control and camera; on-device optimization</td></tr>
       <tr><td>Missions / combat</td><td><span class="tag t-done">Done</span></td><td>Chapter logic, AI/target selection, damage and checkpoints; on-device chapter validation ongoing</td></tr>
       <tr><td>Save / Extras effects</td><td><span class="tag t-done">Done</span></td><td>Checkpoint 44/44 restore chain, save points, Extras entry</td></tr>
-    <tr><td>deko3d backend / direct paths</td><td><span class="tag t-act">Optimizing</span></td><td>Direct mesh commands, NVDEC raw-surface pass-through and NXPK static batching wired; build 22 on SD, on-device validation pending</td></tr>
+    <tr><td>deko3d backend</td><td><span class="tag t-done">Done</span></td><td>NXPK static-geometry batching; performance work ongoing</td></tr>
     </tbody>
   </table>
 </section>
 
 <section class="wrap pad" id="install">
   <h2 class="h2"><span class="n">03</span> Install</h2>
-  <p class="sub">You need a Switch capable of running homebrew, plus your own copy of the PC game data.</p>
+  <p class="sub">You need a Switch capable of running homebrew. The direct-install NSP ships with game data.</p>
   <div class="grid g3">
     <div class="card"><span class="k">STEP 1</span><h3><i></i>Prepare the console</h3>
-      <p>Atmosphère environment and a microSD card. This project ships no game content or assets.</p></div>
+      <p>Atmosphère environment and a microSD card.</p></div>
     <div class="card"><span class="k">STEP 2</span><h3><i></i>Place the data</h3>
-      <p>Unpack your own PC copy into <span class="mono">game/</span> on the SD card; movies go to <span class="mono">game/Movies</span>.</p></div>
+      <p>Install the <span class="mono">direct-install NSP</span>; game data (Chinese and English) is included.</p></div>
     <div class="card"><span class="k">STEP 3</span><h3><i></i>Run</h3>
-      <p>Install the <span class="mono">direct-install NSP</span> (custom firmware required). Gamepad only.</p></div>
+      <p>Launch from the home menu. Gamepad only.</p></div>
   </div>
   <p class="fine" style="margin-top:14px">Current builds default to GPU skinning; build with <span class="mono">PROTO_GPU_SKINNING=OFF</span> to switch back to CPU skinning.</p>
   <p class="fine" style="margin-top:6px">Release format: <b style="color:var(--bone)">direct-install NSP</b> (bring your own game data).</p>
@@ -259,7 +259,9 @@
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
-        <div class="tl">
+          <div class="tl">
+    <div class="ev"><div class="d">2026-12-21 · bilingual NSP</div><h4>Non-diagnostic bilingual NSP / chapter 4–5 tests</h4>
+      <p class="dim">Non-diagnostic bilingual NSP delivered (leaner city and media, unified vehicle controls); Chinese and English builds enable subtitles and rumble on first launch; chapter 4 missions completed with assist and verified to E05M01; chapter 5 E05M03 helicopter tutorial skipped; cutscene subtitles and absorb camera fixed, bilingual NXPK textures completed.</p></div>
     <div class="ev"><div class="d">2026-12-20 · 423r3</div><h4>Chapter testing: two chapter-3 missions / chapter-2 skip</h4>
       <p class="dim">Mac chapter testing resumed: two chapter-3 missions completed with invincibility and gamepad assist (handoff save verified to E04M01); chapter-2 E02M02 is still a skip; sun-shadow regressions after hit and destructible props fixed; Switch menu MSAA clipping and video-menu MSAA 2x/4x fixed.</p></div>
   <div class="tl">
