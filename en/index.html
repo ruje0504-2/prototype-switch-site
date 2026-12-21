@@ -161,7 +161,7 @@
     </div>
 
     <div class="cta">
-      <a class="btn primary" href="#install">Download &amp; Install <small>NRO</small></a>
+      <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
       <a class="btn" href="#log">Changelog <small>R423</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
@@ -239,7 +239,7 @@
   <h2 class="h2"><span class="n">04</span> FAQ</h2>
 
   <details open><summary>What game data do I need? Are assets included?</summary>
-    <p>No assets are included. Only the homebrew code (NRO) is distributed; you must own the PC version. Release packages contain no original game files.</p></details>
+    <p>Game data is included. The direct-install NSP ships with the game data (Chinese and English); no separate PC unpacking is needed.</p></details>
 
   <details><summary>Why no DLSS / ray tracing / FSR2?</summary>
     <p>Tegra X1 has no tensor cores, no RT cores and no FP8 / cooperative-matrix / <span class="mono">VK_NV_cuda_kernel_launch</span>. Hardware ray tracing and the DLSS fast path are impossible, and DLSS 5 is not an upscaler anyway. FSR2/3 need motion vectors and history buffers, which cost more than they give here; we use FSR1 RCAS plus render-resolution tiers.</p></details>
@@ -251,7 +251,7 @@
     <p>No. It is a native ARM64 program: a custom Vulkan renderer, custom resource parsers and custom game logic reading the original data. Unlike Wine / Box64 / FEX compatibility layers.</p></details>
 
   <details><summary>Will the source be released? Is a PC version planned?</summary>
-    <p>The source <b>may</b> be released later, depending on the graphics backend: if the project switches to <b>NVN</b> (Nintendo's proprietary graphics API, subject to NDA), the source <b>cannot be published</b>. The current backend is Vulkan NVK. A PC version is not planned; distribution is NRO builds for Switch.</p></details>
+    <p>The source <b>may</b> be released later, depending on the graphics backend: if the project switches to <b>NVN</b> (Nintendo's proprietary graphics API, subject to NDA), the source <b>cannot be published</b>. The current backend is Vulkan NVK. A PC version is not planned; distribution is a direct-install NSP for Switch.</p></details>
 
   <details><summary>Is this legal?</summary>
     <p>The project contains only original code and tools, no game assets, and bypasses no DRM or copy protection. You must legally own the game. Not affiliated with Activision or Radical Entertainment.</p></details>
@@ -345,11 +345,11 @@
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
         <div class="fine">Updated 2026-12-11 · Round 423 · Delivery 505d01de
-        <div class="fine">Source may be released · blocked if the project moves to NVN · NRO only for now</div>
+        <div class="fine">Source may be released · blocked if the project moves to NVN · direct-install NSP only for now</div>
       </div>
       <div>
         <div class="fine">Rendering: mesa-switch NVK · Platform: libnx · Video: FFmpeg</div>
-        <div class="fine">Distribution: NRO builds (no game assets)</div>
+        <div class="fine">Distribution: direct-install NSP (game data included)</div>
       </div>
     </div>
   </div>
