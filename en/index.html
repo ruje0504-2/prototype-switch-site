@@ -149,7 +149,7 @@
     <div class="eyebrow">Native Horizon Port · Vulkan NVK / deko3d</div>
     <h1 class="title">PROTOTYPE<small>虐杀原形 — NATIVE SWITCH REIMPLEMENTATION</small></h1>
     <p class="lede">
-      Not an emulator. Not a compatibility layer. <b>Not static recompilation either</b> — the 2009 <b>Radical D3D9 engine</b> is reverse-engineered function by function and rebuilt in <b>C11</b> as a native ARM64 NRO that reads the original game data directly. <b>Dual render backends</b>: mesa-switch Vulkan NVK and deko3d (NXPK static-geometry batching, direct mesh commands, NVDEC raw-surface pass-through).
+      Not an emulator. Not a compatibility layer. <b>Not static recompilation either</b> — the 2009 <b>Radical D3D9 engine</b> is reverse-engineered function by function and rebuilt in <b>C11</b> as a native ARM64 binary. <b>Dual render backends</b>: mesa-switch Vulkan NVK and deko3d.
      <b>The engine is modernized</b>: dual Vulkan/deko3d backends, static-geometry batching, parallel recording and task graphs, resource streaming and memory reclamation.</p>
 
     <div class="chips">
@@ -230,8 +230,8 @@
   <p class="fine" style="margin-top:14px">Current builds default to GPU skinning; build with <span class="mono">PROTO_GPU_SKINNING=OFF</span> to switch back to CPU skinning.</p>
   <p class="fine" style="margin-top:6px">Release format: <b style="color:var(--bone)">direct-install NSP</b> (bring your own game data).</p>
   <div class="cta" style="margin-top:14px">
-    <a class="btn primary" href="#" data-drive="gdrive">Google Drive <small>NSP</small></a>
-    <a class="btn" href="#" data-drive="baidu">Baidu Netdisk <small>NSP</small></a>
+    <a class="btn primary" href="#" data-drive="gdrive" aria-label="Google Drive"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3h8l6 10.5h-8z"/><path d="M8 3 2 13.5l4 6.5 6-10.5z"/><path d="M14 10.5 18.5 18h-13l4-7.5z"/></svg> Google Drive</a>
+    <a class="btn" href="#" data-drive="baidu" aria-label="Baidu Netdisk"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 18h11a3.5 3.5 0 0 0 .4-6.98A5.5 5.5 0 0 0 7.2 9.6 4.2 4.2 0 0 0 6.5 18z"/></svg> Baidu Netdisk</a>
   </div>
 </section>
 
