@@ -320,7 +320,7 @@
   <table>
     <thead><tr><th>Role</th><th>Model</th><th>Scope</th><th>Boundary</th></tr></thead>
     <tbody>
-      <tr><td>Main agent (local Codex)</td><td class="num">gpt-6-astra / max</td><td>Default prologue world/player/camera/physics/mission integration; shared graph/factory/GameRuntime; final acceptance and NRO</td><td>No whole-package outsourcing; only independently verifiable modules</td></tr>
+      <tr><td>Main agent (local Codex)</td><td class="num">gpt-6-astra / max</td><td>Default prologue world/player/camera/physics/mission integration; shared graph/factory/GameRuntime; final acceptance and NSP delivery</td><td>No whole-package outsourcing; only independently verifiable modules</td></tr>
       <tr><td>Local Claude</td><td class="num">Opus 5.5 (medium/high/max)</td><td>Small tasks: single-file modules, tools/tests, small reviews</td><td>Mutually exclusive with remote Claude; one owner per package</td></tr>
       <tr><td>Remote Claude</td><td class="num">Opus 5.5 / Fable 5.1 (max, SSH CLI)</td><td>Complex independent modules: GM02 combat CPU, PVIS visibility, SVE saves, pedestrians/target selection</td><td>Pushes only its branch; after a refusal, new conversation, no re-dispatch</td></tr>
       <tr><td>Kimi Code</td><td class="num">k3.1-pro</td><td>Independent modules and deep reviews; can continue others' terminal work</td><td>No Git/account/config/sleep-guard changes</td></tr>
