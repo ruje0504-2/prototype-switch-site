@@ -152,17 +152,17 @@
      <b>引擎已完成现代化改造</b>：Vulkan/deko3d 双后端、静态几何批处理、并行录制与任务图、资源流送与内存回收。 另有 <b>ArmadaOS（arm64 Linux）</b> 版本（已测 KONKR Pocket FIT Elite / 骁龙 8 Elite）。</p>
 
     <div class="chips">
-      <span class="chip">轮次 <b>423</b></span>
+      <span class="chip">轮次 <b>1976</b></span>
       <span class="chip">提交 <b>2062</b></span>
       <span class="chip">最新提交 <b>ff6cbc93</b></span>
       <span class="chip">代码规模 <b>152.4 万行</b></span>
-      <span class="chip">优化轮 <b>423r3</b></span>
+      
       <span class="chip">后端 <b>NVK + deko3d</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">下载与安装 <small>NSP</small></a>
-      <a class="btn" href="#log">更新日志 <small>R423</small></a>
+      <a class="btn" href="#log">更新日志 <small>R1976</small></a>
       <a class="btn" href="#status">当前进度 <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">已发布：直装 NSP（自带游戏数据）</p>
@@ -267,57 +267,23 @@
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
-                  <div class="tl">
-    <div class="ev"><div class="d">2026-12-22 · 最新</div><h4>Switch 真机 PGO 采集与回编</h4>
-      <p class="dim">最新提交 ff6cbc93：接入 Switch 真机 PGO 采集与回编，减少常量、蒙皮和绘制状态的重复提交；修正 PGO 仅暂停或正常退出时保存。</p></div>
-    <div class="ev"><div class="d">2026-12-22 · 最新</div><h4>ArmadaOS ARM64 掌机适配</h4>
-      <p class="dim">最新提交 d146b3b1：适配 ArmadaOS ARM64 掌机与 Steam 安装，接入影片自动硬解与软解回退；已测试机型 <b>KONKR Pocket FIT Elite（骁龙 8 Elite）</b>。</p></div>
-    <div class="ev"><div class="d">2026-12-22 · 最新</div><h4>自由漫游复活事件与载具教程修复</h4>
-      <p class="dim">最新提交 92638302：修复基地/母巢复活后缺少全局事件广播导致的退出；M2 教程与按键图改为 R 连射机炮、ZR 发射导弹；减少夜间重复空灯写入。主机回归通过，待 Switch 复测。</p></div>
-    <div class="ev"><div class="d">2026-12-22 · 尾声通关</div><h4>尾声与自由漫游实测通过</h4>
-      <p class="dim">尾声（E11M01）在第十章航母战实跑通过（第 746 轮）：修复角色重置与生命回复查询、片尾输入、空音乐请求与挂载子对象回收；尾声任务退出后自由漫游连续 660 帧；最新修复自由漫游复活事件退出与载具教程，并减少夜间空灯重复写入。第九章按跳关结束；第八章 E07M04 由玩家协助通过，核验至 E09M01；第五至七章重复工作复测中，第七章地面战帧时间窗口由 88.96 提升到 104.17 FPS。</p></div>
-    <div class="ev"><div class="d">2026-12-21 · 双语直装版</div><h4>无诊断双语直装版 / 第四·五章实测</h4>
-      <p class="dim">交付无诊断双语直装版（精简街区与影音、统一载具操作）；Switch 中英文版首次启动默认开启字幕与震动；第四章逐关经辅助通关并核验至 E05M01；第五章 E05M03 直升机教学跳关；即时演算字幕/吸收机位修正，双语包 NXPK 纹理补齐。</p></div>
-    <div class="ev"><div class="d">2026-12-20 · 423r3</div><h4>逐章实测：第三章两关 / 第二章跳关</h4>
-      <p class="dim">Mac 恢复逐章实测：第三章两关在无敌与手柄辅助下完成（交接档核验至 E04M01）；第二章 E02M02 仍为跳关；日照下车身受击阴影/可破坏道具回归；Switch 主菜单与暂停菜单 MSAA 裁切、视频菜单 MSAA 2x/4x 修复。</p></div>
-  <div class="tl">
-    <div class="ev"><div class="d">2026-12-15 · 高效轮 352–369</div><h4>Switch 性能与稳定性优化</h4>
-      <p class="dim">纹理流送与回收、音频预取、影片帧缓冲、模型/材质常驻、穿插角色动画并批、四核任务优先级、物理岛求解复用；减少粒子准备复制；移除内置 FPS 后验证全动态配置与外部呈现计数；第 22 版后多轮真机复测。</p></div>
-  <div class="tl">
-    <div class="ev"><div class="d">2026-12-11 · R1766–1790</div><h4>全游戏章节 / deko3d 快路径 / 实机修复</h4>
-      <p class="dim">G02 全章节补 Checkpoint 44/44 内存恢复链与 GOH/Lua 重映射；G03–G10 升级商店、任务目标、用户暂停、Consume、手持/载具开火、Mother/终章弹药；Pack 3A/3B/5/6/7/8 动作与节点大批闭合；deko3d Wave 9–12（直传、Maxwell RT 无损压缩、FastZ 并行录制、精确 VS 视锥剔除）；100 NPC 同屏、GPU 蒙皮 512 实例；实机闪退与 NPC 动作异常根治。</p></div>
-    <div class="ev"><div class="d">2026-12-07 · 后端</div><h4>deko3d 双后端与直传路径</h4>
-      <p class="dim">NXPK 静态几何批处理、直接 mesh 命令、NVDEC 原表面直传；NVK 与 deko3d 同时保留。</p></div>
-    <div class="ev"><div class="d">2026-12-06 · deko3d 后端</div><h4>deko3d 后端与直传路径</h4>
-      <p class="dim">新增 deko3d 渲染后端：直接 mesh 命令（PROTO_FEATURE_DEKO_DIRECT_DRAW）、NVDEC 原表面直传（跳过 av_hwframe_transfer_data）、NXPK 静态几何批处理与 GPU 直传；第 22 版 deko3d/NVK 已写卡，实机尚未验收。</p></div>
-  <div class="tl">
-    <div class="ev"><div class="d">2026-12-03 · Package K–R</div><h4>交接后恢复推进：玩家 Motion / AI / HUD / 水体</h4>
-      <p class="dim">源码恢复提交：Package L–R 合并，PE 验证的玩家 Motion 条件 18 项、AI 脚本退休链收敛、transformSlot、阵营/性别/targetAngle HUD、Billboard/Tracer 快照清理与水接线。</p></div>
-    <div class="ev"><div class="d">2026-11-14 · 序章影片</div><h4>序章影片真实播放 5718 帧</h4>
-      <p class="dim">完整菜单 → Normal 槽 08 → 加载 ready 12367 → HUD 黑场 → 原影片 5718 视频帧 / 9,160,192 音轨帧 → 真实世界 GPU 回调；新首错 frame14258 model capture。</p></div>
-    <div class="ev"><div class="d">2026-11-07 · 序章加载</div><h4>主机序章推进到第 261 帧</h4>
-      <p class="dim">默认入口从 113 帧推进到 261 帧；坦克组件 33/42，空袭拖尾、对象退休队列与 ModelScene 双材质在接。模拟步长尚未非零。</p></div>
-    <div class="ev"><div class="d">2026-11-02 · R1125–1130</div><h4>ExceptionFE / PUI 页面 / CKL 检查点 / 脚本帧</h4>
-      <p class="dim">Exception 页面六函数与 GFX/文本/纹理、13 页 PUI 资源与 281 action、CKL 全局捕获/恢复与 CPG 持有、真实 Lua 延迟队列与检查点、脚本帧（暂停门/栈清理/GC）；默认任务仍 10825200/ready0/GameInit0。</p></div>
-    <div class="ev"><div class="d">2026-11-01 · R1104–1119</div><h4>前端会话 / HUD 黑场打字器 / 场景所有者</h4>
-      <p class="dim">黑场、slot15 打字器与流送适配挂上默认 HUD，UI 消费 FIFO；流送 pause 越过 102e35d0；Runtime 唯一前端会话、GameFE +203/+1ff 字段；GOP02 Game/NIS 所有者、PVR 引用与模板准入、NMP/MT02 LOD。默认任务仍 10825200/ready0。</p></div>
-    <div class="ev"><div class="d">2026-11-01 · R1085–1101</div><h4>New Game 世界初始化 / 音频流送 / 首次卡上运行</h4>
-      <p class="dim">Cell_81 主文件与流送网格、116 中景 Drawable/451 图元、真实玩家与活动相机、World 空闲回调（物理/Puppet）、13 包收齐、World AI Lua/导航/策略/路径初始化；AMB01 环境声与任务音轨流送；1099 卡上构建在 Tegra X1/NVK 通过 720p 颜色准备，停于 0x102a7010。</p></div>
-    <div class="ev"><div class="d">2026-10-31 · R1079–1084</div><h4>InGame 世界服务 / HUD 19 槽</h4>
-      <p class="dim">WebNodeLocator、Cell 游戏对象子库存、单个 Geometry 跨页装载、COV01 遮挡体解码与发布/退休、HUD 19 组件与同一影片会话、Lua 重置与按槽清退。</p></div>
-    <div class="ev"><div class="d">2026-10-31 · R1036–1078</div><h4>InGame 进入 / 世界服务 / 行人·NPC</h4>
-      <p class="dim">New Game 越过玩家创建包并进入 InGame；世界服务、环境、引擎时间驱动、车辆灯光、World AI/NPC 群体、可见性查询（NVI）、水体、AI Lua 命令与脚本来源处理陆续接入。</p></div>
-    <div class="ev"><div class="d">2026-10-30 · R995–1035</div><h4>行人链 / 目标选择 / 效果调度</h4>
-      <p class="dim">行人模板与行为第 1–8 批、行人工厂/参数、ActorConfig ATEM、目标选择两批、EffectTrack 参数与默认启动链、旧式 0x11000 shader、RGBA32F 纹理、道具 Playback 整包装载。</p></div>
-    <div class="ev"><div class="d">2026-10-30 · R966–994</div><h4>默认包 / 车辆 / 场景资源</h4>
-      <p class="dim">车辆音频与 ATEM、Playback、Scenario、GameObject 灯光、WorldBoundary/Heli、WorldTriggers、NIS、IntersectionSpawner、AmbientNavMesh、Location 天空、APF03/APF04、TunnelVolume、Heightmap、NPC 实例池与类型。</p></div>
-    <div class="ev"><div class="d">2026-10-29 · R934–965</div><h4>Motion / NIS / Vehicle / 效果</h4>
-      <p class="dim">A11 战斗目的地、Motion 包直载、PropLogic、NIS/Vehicle FIG、效果距离与淡出、到期事务、物理形状射线、EffectManager CPU 池调度。</p></div>
-    <div class="ev"><div class="d">2026-10-27 · R900–933</div><h4>GM02 战斗零件 / 贴花 / 音效</h4>
-      <p class="dim">HitEffect 生产与资源、贴花裁剪与渲染、位置音效、AI A01–A09、T01–T06B、M02–M05、SVE01 存档基础。</p></div>
-    <div class="ev"><div class="d">2026-10-26 · R878–899</div><h4>墙跑落地 / 粒子 / 相机</h4>
-      <p class="dim">WallSlide、墙跳、脱墙落地、PadRumbleSet、CameraShake、GPU 粒子实际调用与完成反馈。</p></div>
-  </div>
+                    <div class="tl">
+    <div class="ev"><div class="d">2026-12-22 · R1975</div><h4>接入 Switch 真机 PGO 采集与回编，减少常量、蒙皮和绘制状态的重复提交</h4><p class="dim">d1d92289</p></div>
+    <div class="ev"><div class="d">2026-12-22 · 更新</div><h4>适配 ArmadaOS ARM64 掌机和 Steam 安装，接入影片自动硬解与软解回退</h4><p class="dim">d146b3b1</p></div>
+    <div class="ev"><div class="d">2026-12-22 · R1974</div><h4>修复自由漫游复活事件退出和载具教程，减少夜间空灯重复写入</h4><p class="dim">92638302</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1973</div><h4>修复尾声复活、片尾输入和挂载资源清退，实测恢复自由漫游</h4><p class="dim">f042e743</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1972</div><h4>修复第十章航母战飞行、姿态和镜头交接并核验结算存档</h4><p class="dim">0552ccfe</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1971</div><h4>第九章实测修正超级士兵接触面条件，记录登车中断及隔离接续档</h4><p class="dim">fb3066c2</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1970</div><h4>修正过场和加载时目标标记提前恢复，增强徒步引导并核验第九章入口</h4><p class="dim">e30ea782</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1969</div><h4>恢复第六章首领特写镜头碰撞和前景遮挡，记录后段负载与回归范围</h4><p class="dim">5c8cfca5</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1968</div><h4>保留第五章检查点乘员挂接，补充车辆故障记录与实跑使用的输入引导测试</h4><p class="dim">ef6e4d68</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1967</div><h4>结束第六章前段补测，修正车辆低细节切换和退役引用，复用 Mac 深度与阴影常量</h4><p class="dim">0f01b049</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1966</div><h4>修正 M2 装甲车驾驶员的 ZR 导弹与 R 连射键位并验证坦克和直升机输入</h4><p class="dim">63a92d49</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1965</div><h4>复用 Mac 模型借用期内的本地纹理校验并按已完成帧对齐线程窗口</h4><p class="dim">e77e9c3c</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1964</div><h4>减少车辆轮询声反复抢占和模型粒子重复准备，记录第五至七章实跑</h4><p class="dim">2e53f5df</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1963</div><h4>记录第八章辅助实测的卡点、母体战声音及连续低帧，保留未通过状态</h4><p class="dim">da5218fc</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1962</div><h4>避免喷射物和远处车辆循环声反复抢占，保护编组中断和 Mac 音频回调</h4><p class="dim">4f9a0a3d</p></div>
+</div>
 </section>
 
 <section class="wrap pad">
@@ -358,7 +324,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">更新于 2026-12-11 · 轮次 423 · 交付 ff6cbc93
+        <div class="fine">更新于 2026-12-22 · 轮次 1976 · 交付 ff6cbc93
         <div class="fine">源码可能发布 · 若转 NVN 则无法公开 · 目前以直装 NSP 发布</div>
       </div>
       <div>
