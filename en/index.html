@@ -153,17 +153,17 @@
      <b>The engine is modernized</b>: dual Vulkan/deko3d backends, static-geometry batching, parallel recording and task graphs, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite).</p>
 
     <div class="chips">
-      <span class="chip">Round <b>423</b></span>
+      <span class="chip">Round <b>1976</b></span>
       <span class="chip">Commits <b>2062</b></span>
       <span class="chip">Latest commit <b>ff6cbc93</b></span>
       <span class="chip">Code size <b>1524k lines</b></span>
-      <span class="chip">Opt round <b>423r3</b></span>
+      
       <span class="chip">Backend <b>NVK + deko3d</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
-      <a class="btn" href="#log">Changelog <small>R423</small></a>
+      <a class="btn" href="#log">Changelog <small>R1976</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Released: direct-install NSP (game data included)</p>
@@ -268,57 +268,23 @@
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
-                  <div class="tl">
-    <div class="ev"><div class="d">2026-12-22 · latest</div><h4>Switch on-device PGO capture and rebuild</h4>
-      <p class="dim">Latest commit ff6cbc93: on-device Switch PGO capture and rebuild, fewer redundant constant, skinning and draw-state submissions; fixes PGO saving only on pause or normal exit.</p></div>
-    <div class="ev"><div class="d">2026-12-22 · latest</div><h4>ArmadaOS ARM64 handheld support</h4>
-      <p class="dim">Latest commit d146b3b1: ArmadaOS ARM64 handheld and Steam install support, automatic movie hardware decode with software fallback; tested device <b>KONKR Pocket FIT Elite (Snapdragon 8 Elite)</b>.</p></div>
-    <div class="ev"><div class="d">2026-12-22 · latest</div><h4>Free-roam revival event and vehicle tutorial fixes</h4>
-      <p class="dim">Latest commit 92638302: fixes the exit caused by missing global event broadcast after base/nest revival; M2 tutorial and button map now R for cannon fire and ZR for missiles; fewer night-time empty-light writes. Host regressions pass; Switch retest pending.</p></div>
-    <div class="ev"><div class="d">2026-12-22 · finale cleared</div><h4>Finale and free roam pass on host</h4>
-      <p class="dim">Finale (E11M01) passed after the chapter-10 carrier mission (round 746): fixed character reset and health query, ending input, empty music requests and attached-child retirement; free roam runs 660 consecutive frames after the mission exits. Chapter 9 ends as a skip; chapter 8 E07M04 passed with player assist and verified to E09M01; chapter 5–7 repeated-work retests lifted the chapter-7 ground battle frame window from 88.96 to 104.17 FPS.</p></div>
-    <div class="ev"><div class="d">2026-12-21 · bilingual NSP</div><h4>Non-diagnostic bilingual NSP / chapter 4–5 tests</h4>
-      <p class="dim">Non-diagnostic bilingual NSP delivered (leaner city and media, unified vehicle controls); Chinese and English builds enable subtitles and rumble on first launch; chapter 4 missions completed with assist and verified to E05M01; chapter 5 E05M03 helicopter tutorial skipped; cutscene subtitles and absorb camera fixed, bilingual NXPK textures completed.</p></div>
-    <div class="ev"><div class="d">2026-12-20 · 423r3</div><h4>Chapter testing: two chapter-3 missions / chapter-2 skip</h4>
-      <p class="dim">Mac chapter testing resumed: two chapter-3 missions completed with invincibility and gamepad assist (handoff save verified to E04M01); chapter-2 E02M02 is still a skip; sun-shadow regressions after hit and destructible props fixed; Switch menu MSAA clipping and video-menu MSAA 2x/4x fixed.</p></div>
-  <div class="tl">
-    <div class="ev"><div class="d">2026-12-15 · wave 352–369</div><h4>Switch performance and stability work</h4>
-      <p class="dim">Texture streaming/reclaim, audio prefetch, movie frame buffering, model/material residency, batched interleaved character animation, 4-core task priorities, physics-island solver reuse; fewer particle-prep copies; built-in FPS removed and fully dynamic configuration verified with external present counters.</p></div>
-  <div class="tl">
-    <div class="ev"><div class="d">2026-12-11 · R1766–1790</div><h4>Full-game chapters / deko3d fast paths / device fixes</h4>
-      <p class="dim">G02 all-chapter checkpoint 44/44 memory-restore chain with GOH/Lua remap; G03–G10 upgrade shop, mission objectives, user pause, consume, held/vehicle fire stats, Mother/finale ammo; Packs 3A/3B/5/6/7/8 close large batches of actions and nodes; deko3d Waves 9–12 (direct paths, Maxwell RT lossless compression, FastZ parallel recording, exact VS frustum culling); 100 NPCs on screen, 512 GPU-skin instances; on-device crashes and NPC animation anomalies fixed.</p></div>
-    <div class="ev"><div class="d">2026-12-07 · backend</div><h4>deko3d dual backend and direct paths</h4>
-      <p class="dim">NXPK static-geometry batching, direct mesh commands and NVDEC raw-surface pass-through; NVK and deko3d both retained.</p></div>
-    <div class="ev"><div class="d">2026-12-06 · deko3d backend</div><h4>deko3d backend and direct paths</h4>
-      <p class="dim">New deko3d rendering backend: direct mesh commands (PROTO_FEATURE_DEKO_DIRECT_DRAW), NVDEC raw-surface pass-through (skips av_hwframe_transfer_data), NXPK static-geometry batching and GPU direct paths; build 22 (deko3d/NVK) written to SD, on-device validation pending.</p></div>
-  <div class="tl">
-    <div class="ev"><div class="d">2026-12-03 · Package K–R</div><h4>Work resumed after handoff: player Motion / AI / HUD / water</h4>
-      <p class="dim">Source commits resume: Package L–R merges with PE-verified 18 player Motion conditions, AI script retirement convergence, transformSlot, faction/gender/targetAngle HUD, Billboard/Tracer snapshot clearing and water wiring.</p></div>
-    <div class="ev"><div class="d">2026-11-14 · prologue movie</div><h4>Prologue movie plays 5,718 frames</h4>
-      <p class="dim">Full menu → Normal slot 08 → load ready 12367 → HUD fade → original movie 5,718 video frames / 9,160,192 audio frames → real world GPU callback; new first error at frame14258 model capture.</p></div>
-    <div class="ev"><div class="d">2026-11-07 · prologue load</div><h4>Host prologue reaches frame 261</h4>
-      <p class="dim">Default entry advances from frame 113 to 261; tank components at 33/42, airstrike trails, object retire queue and ModelScene dual materials being wired. Simulation step still not non-zero.</p></div>
-    <div class="ev"><div class="d">2026-11-02 · R1125–1130</div><h4>ExceptionFE / PUI pages / CKL checkpoints / script frames</h4>
-      <p class="dim">Exception page six functions with GFX/text/textures, 13 PUI pages and 281 actions, CKL global capture/restore with CPG holds, real Lua delay queue and checkpoints, script frames (pause gate/stack cleanup/GC); default mission still 10825200/ready0/GameInit0.</p></div>
-    <div class="ev"><div class="d">2026-11-01 · R1104–1119</div><h4>Frontend session / HUD fade &amp; typewriter / scene owners</h4>
-      <p class="dim">Fade, slot-15 typewriter and streaming adapters on the default HUD with a UI consume FIFO; streaming pause passes 102e35d0; unique runtime frontend session with GameFE +203/+1ff fields; GOP02 Game/NIS owners, PVR references and template admission, NMP/MT02 LOD. Default mission still 10825200/ready0.</p></div>
-    <div class="ev"><div class="d">2026-11-01 · R1085–1101</div><h4>New Game world init / audio streaming / first on-device run</h4>
-      <p class="dim">Cell_81 main file and streaming meshes, 116 midground drawables / 451 primitives, real player and active camera, World idle callbacks (physics/Puppet), all 13 packages, World AI Lua/navigation/strategy/path init; AMB01 ambient and mission audio streaming; the 1099 on-device build passed 720p colour prep on Tegra X1/NVK and stopped at 0x102a7010.</p></div>
-    <div class="ev"><div class="d">2026-10-31 · R1079–1084</div><h4>InGame world services / 19-slot HUD</h4>
-      <p class="dim">WebNodeLocator, Cell game-object sub-inventory, single-Geometry cross-page load, COV01 occluder decode/publish/retire, 19-slot HUD components with shared movie session, Lua reset and per-slot teardown.</p></div>
-    <div class="ev"><div class="d">2026-10-31 · R1036–1078</div><h4>InGame entry / world services / peds and NPCs</h4>
-      <p class="dim">New Game passes the player-creation package into InGame; world services, environment, engine time drivers, vehicle lights, World AI/NPC population, NVI visibility queries, water, AI Lua commands and script-source handling land in sequence.</p></div>
-    <div class="ev"><div class="d">2026-10-30 · R995–1035</div><h4>Pedestrian chain / target selection / effect scheduling</h4>
-      <p class="dim">Pedestrian templates and behaviour stages 1–8, factories/tunables, ActorConfig ATEM, two target-selection batches, EffectTrack parameters and default start chain, legacy 0x11000 shader, RGBA32F textures, prop Playback load.</p></div>
-    <div class="ev"><div class="d">2026-10-30 · R966–994</div><h4>Default packages / vehicles / scene resources</h4>
-      <p class="dim">Vehicle audio and ATEM, Playback, Scenario, GameObject lights, WorldBoundary/Heli, WorldTriggers, NIS, IntersectionSpawner, AmbientNavMesh, Location sky, APF03/APF04, TunnelVolume, Heightmap, NPC instance pool and types.</p></div>
-    <div class="ev"><div class="d">2026-10-29 · R934–965</div><h4>Motion / NIS / Vehicle / effects</h4>
-      <p class="dim">A11 combat destination, Motion direct load, PropLogic, NIS/Vehicle FIG, effect distance and fade, expiry transactions, physics shape raycasts, EffectManager CPU pool scheduling.</p></div>
-    <div class="ev"><div class="d">2026-10-27 · R900–933</div><h4>GM02 combat pieces / decals / audio</h4>
-      <p class="dim">HitEffect production and resources, decal clipping and rendering, positional audio, AI A01–A09, T01–T06B, M02–M05, SVE01 save base.</p></div>
-    <div class="ev"><div class="d">2026-10-26 · R878–899</div><h4>Wall-run landing / particles / camera</h4>
-      <p class="dim">WallSlide, wall jump, detach and landing, PadRumbleSet, CameraShake, GPU particle actual calls and completion feedback.</p></div>
-  </div>
+                    <div class="tl">
+    <div class="ev"><div class="d">2026-12-22 · R1975</div><h4>Switch on-device PGO capture and rebuild; fewer repeated constant, skinning and draw-state submissions</h4><p class="dim">d1d92289</p></div>
+    <div class="ev"><div class="d">2026-12-22 · 更新</div><h4>ArmadaOS ARM64 handheld and Steam install support; automatic movie hardware decode with software fallback</h4><p class="dim">d146b3b1</p></div>
+    <div class="ev"><div class="d">2026-12-22 · R1974</div><h4>Fix free-roam revival event exit and vehicle tutorial; fewer night-time empty-light writes</h4><p class="dim">92638302</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1973</div><h4>Fix finale revival, ending input and attached-resource teardown; free roam restored in testing</h4><p class="dim">f042e743</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1972</div><h4>Fix chapter-10 carrier flight, posture and camera handoff; ending save verified</h4><p class="dim">0552ccfe</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1971</div><h4>Chapter-9 test: fix super-soldier contact condition; record boarding interruption and isolated continue save</h4><p class="dim">fb3066c2</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1970</div><h4>Fix objective markers restoring early during cutscenes/loading; stronger on-foot guidance; chapter-9 entry verified</h4><p class="dim">e30ea782</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1969</div><h4>Restore chapter-6 boss close-up camera collision and foreground occlusion; record late load and regression scope</h4><p class="dim">5c8cfca5</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1968</div><h4>Preserve chapter-5 checkpoint passenger attachment; add vehicle failure record and input guidance test</h4><p class="dim">ef6e4d68</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1967</div><h4>Finish chapter-6 early retest; fix vehicle low-LOD switching and retired references; reuse Mac depth/shadow constants</h4><p class="dim">0f01b049</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1966</div><h4>Fix M2 APC driver ZR missile and R cannon keys; verify tank and helicopter input</h4><p class="dim">63a92d49</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1965</div><h4>Reuse local texture checks during Mac model borrow; align thread windows to completed frames</h4><p class="dim">e77e9c3c</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1964</div><h4>Reduce vehicle polling audio preemption and repeated particle preparation; record chapter 5–7 runs</h4><p class="dim">2e53f5df</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1963</div><h4>Record chapter-8 assist-run blockers, Mother battle audio and sustained low FPS; keep failed status</h4><p class="dim">da5218fc</p></div>
+    <div class="ev"><div class="d">2026-12-21 · R1962</div><h4>Avoid projectile and distant-vehicle loop audio preemption; protect grouping interruptions and Mac audio callbacks</h4><p class="dim">4f9a0a3d</p></div>
+</div>
 </section>
 
 <section class="wrap pad">
@@ -359,7 +325,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-11 · Round 423 · Delivery ff6cbc93
+        <div class="fine">Updated 2026-12-22 · Round 1976 · Delivery ff6cbc93
         <div class="fine">Source may be released · blocked if the project moves to NVN · direct-install NSP only for now</div>
       </div>
       <div>
