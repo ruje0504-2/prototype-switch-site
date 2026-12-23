@@ -153,17 +153,17 @@
      <b>The engine is modernized</b>: dual Vulkan/deko3d backends, static-geometry batching, parallel recording and task graphs, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite).</p>
 
     <div class="chips">
-      <span class="chip">Round <b>1982</b></span>
-      <span class="chip">Commits <b>2066</b></span>
-      <span class="chip">Latest commit <b>659f5714</b></span>
-      <span class="chip">Code size <b>1524k lines</b></span>
+      <span class="chip">Round <b>1986</b></span>
+      <span class="chip">Commits <b>2070</b></span>
+      <span class="chip">Latest commit <b>1d7e0be4</b></span>
+      <span class="chip">Code size <b>1525k lines</b></span>
       
       <span class="chip">Backend <b>NVK + deko3d</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
-      <a class="btn" href="#log">Changelog <small>R1982</small></a>
+      <a class="btn" href="#log">Changelog <small>R1986</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Released: direct-install NSP (game data included)</p>
@@ -197,7 +197,7 @@
   <div class="panel">
     <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub main</span><span class="v">659f5714 · origin/main</span></div>
+    <div class="row"><span>GitHub main</span><span class="v">1d7e0be4 · origin/main</span></div>
     <div class="row"><span>Latest local</span><span class="v">synced with GitHub</span></div>
     <div class="row"><span>Device FPS (New Game scene)</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -236,6 +236,9 @@
     <a class="btn" href="https://pan.baidu.com/s/1l6u8kZKFrlMFPI4TLcAAmw?pwd=kmm2" target="_blank" rel="noopener" data-drive="baidu" aria-label="Baidu Netdisk" title="code kmm2"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 18h11a3.5 3.5 0 0 0 .4-6.98A5.5 5.5 0 0 0 7.2 9.6 4.2 4.2 0 0 0 6.5 18z"/></svg> Baidu Netdisk</a>
   </div>
 
+  <h3 style="margin-top:28px;color:var(--bone)">Optional lighting &amp; texture pack</h3>
+  <p class="fine" style="margin-top:6px">Shipped separately from the program: 183/185 replacement textures (132 P3D files, 1,431 entries) plus original lighting parameters and a 64³ colour LUT. On Switch unpack to the SD root (final path <span class="mono">config/prototype/visual.nxpk</span>); on Mac / ArmadaOS unpack next to the program. Remove or rename it to restore the original visuals; failed validation falls back automatically.</p>
+
   <h3 style="margin-top:28px;color:var(--bone)">ArmadaOS (arm64 Linux)</h3>
   <p class="fine" style="margin-top:6px">arm64 Linux build, tested device: <b>KONKR Pocket FIT Elite (Snapdragon 8 Elite)</b>.</p>
   <div class="cta" style="margin-top:12px">
@@ -269,6 +272,8 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-23 · R1983–1986</div><h4>Optional visual pack / upgrade and event pages / install docs</h4>
+      <p class="dim">R1985 adds an optional lighting + texture pack with runtime fallback on both platforms: shipped separately from the program, it replaces 1,431 textures (132 P3D files, 183/185 DDS) and applies original lighting parameters with a 64³ colour LUT; failures fall back to the original assets. R1984 completes upgrade/event/stat pages, R1983 language flags, R1986 unifies install docs and separates optional assets, recording Switch common patches and the diagnostic build.</p></div>
     <div class="ev"><div class="d">2026-12-22 · R1982</div><h4>Fix map legend and event navigation, upgrade preview flicker and landing scene occlusion</h4><p class="dim">659f5714</p></div>
     <div class="ev"><div class="d">2026-12-22 · R1981</div><h4>Restore side-mission names in CN/EN event list; isolate weapon-wheel right stick from camera input</h4><p class="dim">80f6df59</p></div>
     <div class="ev"><div class="d">2026-12-22 · R1980</div><h4>Restore missile detonation priority; avoid losing projectile destroy action on first-frame hit</h4><p class="dim">fc1b6c97</p></div>
@@ -331,7 +336,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-22 · Round 1982 · Delivery 659f5714
+        <div class="fine">Updated 2026-12-23 · Round 1986 · Delivery 1d7e0be4
         <div class="fine">Source may be released · blocked if the project moves to NVN · direct-install NSP only for now</div>
       </div>
       <div>
