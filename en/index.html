@@ -153,17 +153,17 @@
      <b>The engine is modernized</b>: parallel recording and task graphs, static-geometry batching, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite). An optional <b>lighting &amp; texture pack</b> is available (replacement textures + original lighting parameters/LUT, toggled independently).</p>
 
     <div class="chips">
-      <span class="chip">Round <b>2036</b></span>
-      <span class="chip">Commits <b>2122</b></span>
-      <span class="chip">Latest commit <b>34bfaa9c</b></span>
-      <span class="chip">Code size <b>1548k lines</b></span>
+      <span class="chip">Round <b>2042</b></span>
+      <span class="chip">Commits <b>2130</b></span>
+      <span class="chip">Latest commit <b>1c161a2a</b></span>
+      <span class="chip">Code size <b>1554k lines</b></span>
       
       <span class="chip">Backend <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
-      <a class="btn" href="#log">Changelog <small>R2036</small></a>
+      <a class="btn" href="#log">Changelog <small>R2042</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Released: direct-install NSP (game data included)</p>
@@ -176,7 +176,7 @@
   <p class="sub">Every item below is a real code path running on Switch; original data stays read-only. Status reflects the current build.</p>
   <div class="grid g3">
     <div class="card"><span class="k">RENDERER</span><h3><i></i>NVN renderer (Switch)</h3>
-      <p>Multi-pass midground / opaque / translucent / lighting with real material and shader pairs; Switch defaults to the NVN backend, NXPK static-geometry batching; 30/60/VSync and Off/FSR present modes.</p></div>
+      <p>Multi-pass midground / opaque / translucent / lighting with real material and shader pairs; Switch defaults to the NVN backend, NXPK static-geometry batching; frame generation (AI submodule vk-frame-interpolation): Switch 20→60 / 30→60, ArmadaOS 40→120 / 60→120; 30/60/VSync and Off/FSR present modes.</p></div>
     <div class="card"><span class="k">WORLD</span><h3><i></i>World &amp; streaming</h3>
       <p>Startup packages, city zones, StreamDriver, mission slots and package lifetime; real package declarations and trigger volumes.</p></div>
     <div class="card"><span class="k">PHYSICS</span><h3><i></i>Collision &amp; ragdoll</h3>
@@ -197,7 +197,7 @@
   <div class="panel">
     <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub main</span><span class="v">34bfaa9c · origin/main</span></div>
+    <div class="row"><span>GitHub main</span><span class="v">1c161a2a · origin/main</span></div>
     <div class="row"><span>Latest local</span><span class="v">synced with GitHub</span></div>
     <div class="row"><span>Device FPS (New Game scene)</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -274,6 +274,14 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-25 · R2040 frame generation</div><h4>Frame generation (interpolation)</h4>
+      <p class="dim">New AI-written interpolation submodule <a href="https://github.com/ruje0504-2/vk-frame-interpolation" target="_blank" rel="noopener">vk-frame-interpolation</a>, wired into frame-generation and interpolation settings: <b>Switch 20→60, 30→60</b>; <b>ArmadaOS 40→120, 60→120</b>. R2042 fixes missing glyphs and CN/EN abbreviations in the interpolation menu.</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2042</div><h4>Fix missing glyphs in interpolation menu; unify CN/EN abbreviations and check bilingual fonts</h4><p class="dim">1c161a2a</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2041</div><h4>Fix overly strong area reverb with original stereo matrix; verify stereo and 8-channel sends</h4><p class="dim">843da7ef</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2040</div><h4>Merge frame-generation submodule and interpolation settings; fix display-interval feedback; verify NVN shaders</h4><p class="dim">0bdfb877</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2039</div><h4>Add original visual history and depth of field; fix audio routing, movie mixing and input</h4><p class="dim">081b72d9</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2038</div><h4>Restore New Game+, pause exit and combat flow; fix flight, suspension, loading subtitles and NVN trail input</h4><p class="dim">61b9ef2c</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2037</div><h4>Optimize NVN main-view occlusion; fix frame-slot lock contention and cutscene vehicle blocking; add whipfist diagnostics</h4><p class="dim">86295984</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2036</div><h4>Update home page and Switch install guide: distinguish NVN and ArmadaOS updates and lighting settings</h4><p class="dim">34bfaa9c</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2035</div><h4>Merge NVN depth multi-draw, material table and load optimizations; fix first-group texture replay; check whipfist day/night lighting</h4><p class="dim">06f6ca5e</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2034</div><h4>Follow current vehicle camera per original; restore pre-visual-pack UI and whipfist pose; refine error log</h4><p class="dim">ec1fb6f6</p></div>
@@ -354,7 +362,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-25 · Round 2036 · Delivery 34bfaa9c
+        <div class="fine">Updated 2026-12-25 · Round 2042 · Delivery 1c161a2a
         <div class="fine">Source not public for now (NVN) · direct-install NSP only</div>
       </div>
       <div>
