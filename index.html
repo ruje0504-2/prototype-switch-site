@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>虐杀原形 · Switch 原生重实现</title>
-<meta name="description" content="PROTOTYPE（虐杀原形）的 Nintendo Switch 原生重实现：ARM64 + Vulkan NVK，逆向重写引擎，非模拟器、非兼容层。">
+<meta name="description" content="PROTOTYPE（虐杀原形）的 Nintendo Switch 原生重实现：ARM64 + NVN，逆向重写引擎，非模拟器、非兼容层。">
 <style>
   :root{
     --ink:#060507; --ink2:#0b090d; --ink3:#140f16; --line:rgba(231,224,210,.12);
@@ -145,28 +145,28 @@
       </nav>
     </div>
 
-    <div class="eyebrow">Native Horizon Port · Vulkan NVK / deko3d</div>
+    <div class="eyebrow">Native Horizon Port · NVN</div>
     <h1 class="title">虐杀原形<small>PROTOTYPE — NATIVE SWITCH REIMPLEMENTATION</small></h1>
     <p class="lede">
-      不是模拟器，不是兼容层，<b>也不是静态重编译</b>——把 2009 年的 <b>Radical D3D9 引擎</b>逐函数逆向，用 <b>C11</b> 重新实现成 ARM64 原生程序。<b>渲染双后端</b>：mesa-switch Vulkan NVK 与 deko3d。
-     <b>引擎已完成现代化改造</b>：Vulkan/deko3d 双后端、静态几何批处理、并行录制与任务图、资源流送与内存回收。 另有 <b>ArmadaOS（arm64 Linux）</b> 版本（已测 KONKR Pocket FIT Elite / 骁龙 8 Elite）。 另提供<b>可选光影纹理包</b>（替换贴图 + 原版光照参数/颜色表，可独立开关）。</p>
+      不是模拟器，不是兼容层，<b>也不是静态重编译</b>——把 2009 年的 <b>Radical D3D9 引擎</b>逐函数逆向，用 <b>C11</b> 重新实现成 ARM64 原生程序。<b>渲染后端</b>：NVN（Switch 原生图形 API）；ArmadaOS 版使用 Vulkan。
+     <b>引擎已完成现代化改造</b>：并行录制与任务图、静态几何批处理、资源流送与内存回收。 另有 <b>ArmadaOS（arm64 Linux）</b> 版本（已测 KONKR Pocket FIT Elite / 骁龙 8 Elite）。 另提供<b>可选光影纹理包</b>（替换贴图 + 原版光照参数/颜色表，可独立开关）。</p>
 
     <div class="chips">
-      <span class="chip">轮次 <b>1993</b></span>
-      <span class="chip">提交 <b>2077</b></span>
-      <span class="chip">最新提交 <b>ae5710d4</b></span>
-      <span class="chip">代码规模 <b>152.8 万行</b></span>
+      <span class="chip">轮次 <b>2029</b></span>
+      <span class="chip">提交 <b>2115</b></span>
+      <span class="chip">最新提交 <b>95b4f8b0</b></span>
+      <span class="chip">代码规模 <b>154.6 万行</b></span>
       
-      <span class="chip">后端 <b>NVK + deko3d</b></span>
+      <span class="chip">后端 <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">下载与安装 <small>NSP</small></a>
-      <a class="btn" href="#log">更新日志 <small>R1993</small></a>
+      <a class="btn" href="#log">更新日志 <small>R2029</small></a>
       <a class="btn" href="#status">当前进度 <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">已发布：直装 NSP（自带游戏数据）</p>
-    <p class="fine" style="margin-top:8px"><b style="color:var(--bone)">完成度 99%</b>：Mac 已跑完 Vulkan 测试，Switch 版 deko3d 待测。</p>
+    <p class="fine" style="margin-top:8px"><b style="color:var(--bone)">完成度 99%</b>：Switch 默认 NVN；ArmadaOS 使用 Vulkan。</p>
   </div>
 </header>
 
@@ -174,8 +174,8 @@
   <h2 class="h2"><span class="n">01</span> 已接通的原生实现</h2>
   <p class="sub">全部为运行在 Switch 上的真实代码路径；原版数据只读。状态以当前构建为准。</p>
   <div class="grid g3">
-    <div class="card"><span class="k">RENDERER</span><h3><i></i>Vulkan NVK + deko3d 渲染器</h3>
-      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对；NVK 与 deko3d 双后端，NXPK 静态几何批处理；30/60/VSync 与 Off/FSR 呈现。</p></div>
+    <div class="card"><span class="k">RENDERER</span><h3><i></i>NVN 渲染器（Switch）</h3>
+      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对；Switch 默认 NVN 后端，NXPK 静态几何批处理；30/60/VSync 与 Off/FSR 呈现。</p></div>
     <div class="card"><span class="k">WORLD</span><h3><i></i>世界与流送</h3>
       <p>Startup 包、城区资源、StreamDriver、任务槽与包生命周期；真实包声明与触发区。</p></div>
     <div class="card"><span class="k">PHYSICS</span><h3><i></i>碰撞与布娃娃</h3>
@@ -196,7 +196,7 @@
   <div class="panel">
     <div class="row"><span>可玩序章（验收口径）</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub 主线</span><span class="v">ae5710d4 · origin/main</span></div>
+    <div class="row"><span>GitHub 主线</span><span class="v">95b4f8b0 · origin/main</span></div>
     <div class="row"><span>本地最新</span><span class="v">与 GitHub 同步</span></div>
     <div class="row"><span>实机帧率（New Game 场景）</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -212,7 +212,7 @@
       <tr><td>真实玩家闭环</td><td><span class="tag t-done">已完成</span></td><td>38 组件玩家、墙跑/落地、操控与相机；实机优化中</td></tr>
       <tr><td>任务 / 战斗</td><td><span class="tag t-done">已完成</span></td><td>章节逻辑、AI/目标选择、伤害与检查点；实机章节验收进行中</td></tr>
       <tr><td>存档 / Extras 效果</td><td><span class="tag t-done">已完成</span></td><td>Checkpoint 44/44 恢复链、存档点、Extras 入口</td></tr>
-    <tr><td>deko3d 后端</td><td><span class="tag t-done">已完成</span></td><td>静态几何 NXPK 批处理；性能优化中</td></tr>
+    <tr><td>NVN 后端</td><td><span class="tag t-done">已完成</span></td><td>Switch 默认 NVN；ArmadaOS/Mac 使用 Vulkan</td></tr>
     </tbody>
   </table>
 </section>
@@ -263,15 +263,17 @@
     <p>中文覆盖包来源：<a href="https://b23.tv/QYtzGD3" target="_blank" rel="noopener">え源太子の的个人空间 - 哔哩哔哩</a></p></details>
 
   <details><summary>这是模拟器或 Wine 吗？</summary>
-    <p>不是。它是 ARM64 原生程序：自写 Vulkan/deko3d 渲染器、自写资源解析、自写游戏逻辑；直装 NSP 自带游戏数据。与 Wine/Box64/FEX 的兼容层方案完全不同。</p></details>
+    <p>不是。它是 ARM64 原生程序：自写 NVN/Vulkan 渲染器、自写资源解析、自写游戏逻辑；直装 NSP 自带游戏数据。与 Wine/Box64/FEX 的兼容层方案完全不同。</p></details>
 
   <details><summary>会公开源码吗？会出 PC 版吗？</summary>
-    <p>源码<b>有可能</b>在后续发布，但取决于图形后端：如果切换到 <b>NVN</b>（任天堂专有图形 API，受 NDA 约束），源码就<b>无法公开</b>；当前后端是 Vulkan NVK + deko3d。PC 版不在计划内。分发形式为 Switch 用的直装 NSP。</p></details>
+    <p>已切换到 <b>NVN</b>（任天堂专有图形 API，受 NDA 约束），源码<b>暂不公开</b>。PC 版不在计划内；分发形式为 Switch 用的直装 NSP。</p></details>
 </section>
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-24 · R1999–2029</div><h4>Switch 渲染后端切换为 NVN</h4>
+      <p class="dim">R1999 接入 Switch NVN 后端；R2024 Switch 默认走 NVN 并在程序更新时跳过外置资源扫描；R2018–R2029 完善 NVN 多线程/并行录制、深度任务分工、贴图与材质缓存、暂停计时、加载提示与支线事件。ArmadaOS 保留 Vulkan 后端（R2010 起并行录制）。因改用 NVN（NDA 约束），源码暂不公开。</p></div>
     <div class="ev"><div class="d">2026-12-24 · R1993</div><h4>修复街区车辆碰到已注销对象时的错误退出，记录开场士兵射击复测</h4><p class="dim">ae5710d4</p></div>
     <div class="ev"><div class="d">2026-12-24 · R1992</div><h4>修复装甲车履带断声并减少物理预建和音频重复检查</h4><p class="dim">d3dfaad4</p></div>
     <div class="ev"><div class="d">2026-12-23 · R1991</div><h4>统一 Switch 与 ArmadaOS 日志和手柄提示的中英文按键说明，精简项目首页</h4><p class="dim">d28d3c8c</p></div>
@@ -308,11 +310,11 @@
 <section class="wrap pad">
   <h2 class="h2"><span class="n">06</span> 技术栈</h2>
   <div class="stack">
-    <span>C11</span><span>Vulkan 1.2+</span><span>mesa-switch NVK 26.2.4</span><span>deko3d（静态几何/直传）</span><span>libnx</span>
+    <span>C11</span><span>NVN（Switch）</span><span>Vulkan（ArmadaOS/Mac）</span><span>libnx</span>
     <span>FFmpeg (avcodec/swscale)</span><span>Lua 5.1</span><span>ARM64 / NEON</span>
     <span>CMake + devkitA64</span><span>ASan / UBSan</span>
   </div>
-  <p class="fine" style="margin-top:10px">应用按 Vulkan 1.2 API 请求；mesa-switch NVK 26.2.4 驱动支持 ≥1.3，超出 1.2 基线的特性以驱动实际暴露为准。</p>
+  <p class="fine" style="margin-top:10px">Switch 使用 NVN（任天堂原生图形 API）；ArmadaOS / Mac 使用 Vulkan。</p>
 </section>
 
 <section class="wrap pad" id="collab">
@@ -343,11 +345,11 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">更新于 2026-12-24 · 轮次 1993 · 交付 ae5710d4
-        <div class="fine">源码可能发布 · 若转 NVN 则无法公开 · 目前以直装 NSP 发布</div>
+        <div class="fine">更新于 2026-12-24 · 轮次 2029 · 交付 95b4f8b0
+        <div class="fine">源码暂不公开（已改用 NVN）· 目前以直装 NSP 发布</div>
       </div>
       <div>
-        <div class="fine">渲染：mesa-switch NVK · 平台：libnx · 视频：FFmpeg</div>
+        <div class="fine">渲染：NVN（Switch）/ Vulkan（ArmadaOS）· 平台：libnx · 视频：FFmpeg</div>
         <div class="fine">分发：直装 NSP（自带游戏数据）· 百度网盘提取码 <b>kmm2</b></div>
         <div class="fine">反馈 Bug 群：<b style="color:var(--bone)">1126272351</b></div>
       </div>
