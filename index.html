@@ -175,7 +175,7 @@
   <p class="sub">全部为运行在 Switch 上的真实代码路径；原版数据只读。状态以当前构建为准。</p>
   <div class="grid g3">
     <div class="card"><span class="k">RENDERER</span><h3><i></i>NVN 渲染器（Switch）</h3>
-      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对；Switch 默认 NVN 后端，NXPK 静态几何批处理；帧生成插帧（AI 子模块 vk-frame-interpolation）：Switch 20→60 / 30→60，ArmadaOS 40→120 / 60→120；30/60/VSync 与 Off/FSR 呈现。</p></div>
+      <p>中景/不透明/半透明/光照多 pass，真实材质与 Shader 对；Switch 默认 NVN 后端，NXPK 静态几何批处理；帧生成插帧（AI 子模块 vk-frame-interpolation）：Switch 20→60 / 30→60；30/60/VSync 与 Off/FSR 呈现。</p></div>
     <div class="card"><span class="k">WORLD</span><h3><i></i>世界与流送</h3>
       <p>Startup 包、城区资源、StreamDriver、任务槽与包生命周期；真实包声明与触发区。</p></div>
     <div class="card"><span class="k">PHYSICS</span><h3><i></i>碰撞与布娃娃</h3>
@@ -274,7 +274,7 @@
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
                     <div class="tl">
     <div class="ev"><div class="d">2026-12-25 · R2040 插帧</div><h4>帧生成（插帧）功能</h4>
-      <p class="dim">新增 AI 编写的插帧子模块 <a href="https://github.com/ruje0504-2/vk-frame-interpolation" target="_blank" rel="noopener">vk-frame-interpolation</a>，并接入帧生成与插补设置：<b>Switch 支持 20→60、30→60</b>；<b>ArmadaOS 支持 40→120、60→120</b>。R2042 修复插帧菜单缺字与中英文简写。</p></div>
+      <p class="dim">新增 AI 编写的插帧子模块 <a href="https://github.com/ruje0504-2/vk-frame-interpolation" target="_blank" rel="noopener">vk-frame-interpolation</a>，并接入帧生成与插补设置：<b>Switch 支持 20→60、30→60</b>。R2042 修复插帧菜单缺字与中英文简写。</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2042</div><h4>修复插帧菜单缺字，统一中英文简写并核对双语字库</h4><p class="dim">1c161a2a</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2041</div><h4>按原版立体声矩阵修正区域混响过强，核对双声道与八路回送</h4><p class="dim">843da7ef</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2040</div><h4>合入帧生成子模块与插补设置，修复显示间隔反馈并核对 NVN 着色器</h4><p class="dim">0bdfb877</p></div>
