@@ -176,7 +176,7 @@
   <p class="sub">Every item below is a real code path running on Switch; original data stays read-only. Status reflects the current build.</p>
   <div class="grid g3">
     <div class="card"><span class="k">RENDERER</span><h3><i></i>NVN renderer (Switch)</h3>
-      <p>Multi-pass midground / opaque / translucent / lighting with real material and shader pairs; Switch defaults to the NVN backend, NXPK static-geometry batching; frame generation (AI submodule vk-frame-interpolation): Switch 20→60 / 30→60, ArmadaOS 40→120 / 60→120; 30/60/VSync and Off/FSR present modes.</p></div>
+      <p>Multi-pass midground / opaque / translucent / lighting with real material and shader pairs; Switch defaults to the NVN backend, NXPK static-geometry batching; frame generation (AI submodule vk-frame-interpolation): Switch 20→60 / 30→60; 30/60/VSync and Off/FSR present modes.</p></div>
     <div class="card"><span class="k">WORLD</span><h3><i></i>World &amp; streaming</h3>
       <p>Startup packages, city zones, StreamDriver, mission slots and package lifetime; real package declarations and trigger volumes.</p></div>
     <div class="card"><span class="k">PHYSICS</span><h3><i></i>Collision &amp; ragdoll</h3>
@@ -275,7 +275,7 @@
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
     <div class="ev"><div class="d">2026-12-25 · R2040 frame generation</div><h4>Frame generation (interpolation)</h4>
-      <p class="dim">New AI-written interpolation submodule <a href="https://github.com/ruje0504-2/vk-frame-interpolation" target="_blank" rel="noopener">vk-frame-interpolation</a>, wired into frame-generation and interpolation settings: <b>Switch 20→60, 30→60</b>; <b>ArmadaOS 40→120, 60→120</b>. R2042 fixes missing glyphs and CN/EN abbreviations in the interpolation menu.</p></div>
+      <p class="dim">New AI-written interpolation submodule <a href="https://github.com/ruje0504-2/vk-frame-interpolation" target="_blank" rel="noopener">vk-frame-interpolation</a>, wired into frame-generation and interpolation settings: <b>Switch 20→60, 30→60</b>. R2042 fixes missing glyphs and CN/EN abbreviations in the interpolation menu.</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2042</div><h4>Fix missing glyphs in interpolation menu; unify CN/EN abbreviations and check bilingual fonts</h4><p class="dim">1c161a2a</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2041</div><h4>Fix overly strong area reverb with original stereo matrix; verify stereo and 8-channel sends</h4><p class="dim">843da7ef</p></div>
     <div class="ev"><div class="d">2026-12-25 · R2040</div><h4>Merge frame-generation submodule and interpolation settings; fix display-interval feedback; verify NVN shaders</h4><p class="dim">0bdfb877</p></div>
