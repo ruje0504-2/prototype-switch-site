@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PROTOTYPE · Native Switch Reimplementation</title>
-<meta name="description" content="Native Nintendo Switch reimplementation of PROTOTYPE (虐杀原形): ARM64 + Vulkan NVK, engine reverse-engineered and rewritten. Not an emulator, not a compatibility layer.">
+<meta name="description" content="Native Nintendo Switch reimplementation of PROTOTYPE (虐杀原形): ARM64 + NVN, engine reverse-engineered and rewritten. Not an emulator, not a compatibility layer.">
 <link rel="alternate" hreflang="zh-CN" href="../">
 <style>
   :root{
@@ -146,28 +146,28 @@
       </nav>
     </div>
 
-    <div class="eyebrow">Native Horizon Port · Vulkan NVK / deko3d</div>
+    <div class="eyebrow">Native Horizon Port · NVN</div>
     <h1 class="title">PROTOTYPE<small>虐杀原形 — NATIVE SWITCH REIMPLEMENTATION</small></h1>
     <p class="lede">
-      Not an emulator. Not a compatibility layer. <b>Not static recompilation either</b> — the 2009 <b>Radical D3D9 engine</b> is reverse-engineered function by function and rebuilt in <b>C11</b> as a native ARM64 binary. <b>Dual render backends</b>: mesa-switch Vulkan NVK and deko3d.
-     <b>The engine is modernized</b>: dual Vulkan/deko3d backends, static-geometry batching, parallel recording and task graphs, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite). An optional <b>lighting &amp; texture pack</b> is available (replacement textures + original lighting parameters/LUT, toggled independently).</p>
+      Not an emulator. Not a compatibility layer. <b>Not static recompilation either</b> — the 2009 <b>Radical D3D9 engine</b> is reverse-engineered function by function and rebuilt in <b>C11</b> as a native ARM64 binary. <b>Renderer</b>: NVN (Switch native graphics API); the ArmadaOS build uses Vulkan.
+     <b>The engine is modernized</b>: parallel recording and task graphs, static-geometry batching, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite). An optional <b>lighting &amp; texture pack</b> is available (replacement textures + original lighting parameters/LUT, toggled independently).</p>
 
     <div class="chips">
-      <span class="chip">Round <b>1993</b></span>
-      <span class="chip">Commits <b>2077</b></span>
-      <span class="chip">Latest commit <b>ae5710d4</b></span>
-      <span class="chip">Code size <b>1528k lines</b></span>
+      <span class="chip">Round <b>2029</b></span>
+      <span class="chip">Commits <b>2115</b></span>
+      <span class="chip">Latest commit <b>95b4f8b0</b></span>
+      <span class="chip">Code size <b>1546k lines</b></span>
       
-      <span class="chip">Backend <b>NVK + deko3d</b></span>
+      <span class="chip">Backend <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
-      <a class="btn" href="#log">Changelog <small>R1993</small></a>
+      <a class="btn" href="#log">Changelog <small>R2029</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Released: direct-install NSP (game data included)</p>
-    <p class="fine" style="margin-top:8px"><b style="color:var(--bone)">Completion 99%</b>: Vulkan tests finished on Mac; Switch deko3d build pending testing.</p>
+    <p class="fine" style="margin-top:8px"><b style="color:var(--bone)">Completion 99%</b>: Switch defaults to NVN; ArmadaOS uses Vulkan.</p>
   </div>
 </header>
 
@@ -175,8 +175,8 @@
   <h2 class="h2"><span class="n">01</span> Native implementations in place</h2>
   <p class="sub">Every item below is a real code path running on Switch; original data stays read-only. Status reflects the current build.</p>
   <div class="grid g3">
-    <div class="card"><span class="k">RENDERER</span><h3><i></i>Vulkan NVK + deko3d renderer</h3>
-      <p>Multi-pass midground / opaque / translucent / lighting with real material and shader pairs; dual NVK and deko3d backends, NXPK static-geometry batching, direct mesh commands and NVDEC raw-surface pass-through; 30/60/VSync and Off/FSR present modes.</p></div>
+    <div class="card"><span class="k">RENDERER</span><h3><i></i>NVN renderer (Switch)</h3>
+      <p>Multi-pass midground / opaque / translucent / lighting with real material and shader pairs; Switch defaults to the NVN backend, NXPK static-geometry batching; 30/60/VSync and Off/FSR present modes.</p></div>
     <div class="card"><span class="k">WORLD</span><h3><i></i>World &amp; streaming</h3>
       <p>Startup packages, city zones, StreamDriver, mission slots and package lifetime; real package declarations and trigger volumes.</p></div>
     <div class="card"><span class="k">PHYSICS</span><h3><i></i>Collision &amp; ragdoll</h3>
@@ -197,7 +197,7 @@
   <div class="panel">
     <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub main</span><span class="v">ae5710d4 · origin/main</span></div>
+    <div class="row"><span>GitHub main</span><span class="v">95b4f8b0 · origin/main</span></div>
     <div class="row"><span>Latest local</span><span class="v">synced with GitHub</span></div>
     <div class="row"><span>Device FPS (New Game scene)</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -213,7 +213,7 @@
       <tr><td>Real player loop</td><td><span class="tag t-done">Done</span></td><td>38-component player, wall-run/landing, control and camera; on-device optimization</td></tr>
       <tr><td>Missions / combat</td><td><span class="tag t-done">Done</span></td><td>Chapter logic, AI/target selection, damage and checkpoints; on-device chapter validation ongoing</td></tr>
       <tr><td>Save / Extras effects</td><td><span class="tag t-done">Done</span></td><td>Checkpoint 44/44 restore chain, save points, Extras entry</td></tr>
-    <tr><td>deko3d backend</td><td><span class="tag t-done">Done</span></td><td>NXPK static-geometry batching; performance work ongoing</td></tr>
+    <tr><td>NVN backend</td><td><span class="tag t-done">Done</span></td><td>Switch defaults to NVN; ArmadaOS/Mac use Vulkan</td></tr>
     </tbody>
   </table>
 </section>
@@ -255,10 +255,10 @@
     <p>Game data is included. The direct-install NSP ships with the game data (Chinese and English); no separate PC unpacking is needed.</p></details>
 
   <details><summary>Is this an emulator or Wine?</summary>
-    <p>No. It is a native ARM64 program with custom Vulkan/deko3d renderers, resource parsers and game logic; the direct-install NSP ships with game data. Unlike Wine / Box64 / FEX compatibility layers.</p></details>
+    <p>No. It is a native ARM64 program with custom NVN/Vulkan renderers, resource parsers and game logic; the direct-install NSP ships with game data. Unlike Wine / Box64 / FEX compatibility layers.</p></details>
 
   <details><summary>Will the source be released? Is a PC version planned?</summary>
-    <p>The source <b>may</b> be released later, depending on the graphics backend: if the project switches to <b>NVN</b> (Nintendo's proprietary graphics API, subject to NDA), the source <b>cannot be published</b>. The current backend is Vulkan NVK. A PC version is not planned; distribution is a direct-install NSP for Switch.</p></details>
+    <p>The project has switched to <b>NVN</b> (Nintendo's proprietary graphics API, subject to NDA), so the source is <b>not public for now</b>. A PC version is not planned; distribution is a direct-install NSP for Switch.</p></details>
 
   <details><summary>Cheat code?</summary>
     <p><b style="color:var(--bone)">↑↑↑↑↑↑↑↑</b> (press Up × 8) — invincibility mode.</p></details>
@@ -273,6 +273,8 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-24 · R1999–2029</div><h4>Switch renderer switched to NVN</h4>
+      <p class="dim">R1999 added the Switch NVN backend; R2024 makes NVN the default on Switch and skips external asset scans on program updates; R2018–R2029 add NVN multithreading/parallel recording, depth job split, texture/material caching, pause timing, loading hints and side events. ArmadaOS keeps the Vulkan backend (parallel recording since R2010). Source is not public for now due to NVN.</p></div>
     <div class="ev"><div class="d">2026-12-24 · R1993</div><h4>Fix erroneous exit when street vehicles hit retired objects; record opening soldier-fire retest</h4><p class="dim">ae5710d4</p></div>
     <div class="ev"><div class="d">2026-12-24 · R1992</div><h4>Fix APC track sound cut-out; reduce physics prebuild and redundant audio checks</h4><p class="dim">d3dfaad4</p></div>
     <div class="ev"><div class="d">2026-12-23 · R1991</div><h4>Unify CN/EN button descriptions in Switch and ArmadaOS logs and gamepad hints; trim project home page</h4><p class="dim">d28d3c8c</p></div>
@@ -309,11 +311,11 @@
 <section class="wrap pad">
   <h2 class="h2"><span class="n">06</span> Tech stack</h2>
   <div class="stack">
-    <span>C11</span><span>Vulkan 1.2+</span><span>mesa-switch NVK 26.2.4</span><span>deko3d (static geometry/direct)</span><span>libnx</span>
+    <span>C11</span><span>NVN (Switch)</span><span>Vulkan (ArmadaOS/Mac)</span><span>libnx</span>
     <span>FFmpeg (avcodec/swscale)</span><span>Lua 5.1</span><span>ARM64 / NEON</span>
     <span>CMake + devkitA64</span><span>ASan / UBSan</span>
   </div>
-  <p class="fine" style="margin-top:10px">The app requests the Vulkan 1.2 API; the mesa-switch NVK 26.2.4 driver supports ≥1.3. Features above the 1.2 baseline depend on what the driver exposes.</p>
+  <p class="fine" style="margin-top:10px">Switch uses NVN (Nintendo's native graphics API); ArmadaOS / Mac use Vulkan.</p>
 </section>
 
 <section class="wrap pad" id="collab">
@@ -344,11 +346,11 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-24 · Round 1993 · Delivery ae5710d4
-        <div class="fine">Source may be released · blocked if the project moves to NVN · direct-install NSP only for now</div>
+        <div class="fine">Updated 2026-12-24 · Round 2029 · Delivery 95b4f8b0
+        <div class="fine">Source not public for now (NVN) · direct-install NSP only</div>
       </div>
       <div>
-        <div class="fine">Rendering: mesa-switch NVK · Platform: libnx · Video: FFmpeg</div>
+        <div class="fine">Rendering: NVN (Switch) / Vulkan (ArmadaOS) · Platform: libnx · Video: FFmpeg</div>
         <div class="fine">Distribution: direct-install NSP (game data included)</div>
       </div>
     </div>
