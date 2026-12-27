@@ -152,17 +152,17 @@
      <b>引擎已完成现代化改造</b>：并行录制与任务图、静态几何批处理、资源流送与内存回收。 另有 <b>ArmadaOS（arm64 Linux）</b> 版本（已测 KONKR Pocket FIT Elite / 骁龙 8 Elite）。 另提供<b>可选光影纹理包</b>（替换贴图 + 原版光照参数/颜色表，可独立开关）。</p>
 
     <div class="chips">
-      <span class="chip">轮次 <b>2072</b></span>
-      <span class="chip">提交 <b>2217</b></span>
-      <span class="chip">最新提交 <b>33c3dc2d</b></span>
-      <span class="chip">代码规模 <b>157.2 万行</b></span>
+      <span class="chip">轮次 <b>2084</b></span>
+      <span class="chip">提交 <b>2239</b></span>
+      <span class="chip">最新提交 <b>640def4d</b></span>
+      <span class="chip">代码规模 <b>158.8 万行</b></span>
       
       <span class="chip">后端 <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">下载与安装 <small>NSP</small></a>
-      <a class="btn" href="#log">更新日志 <small>R2072</small></a>
+      <a class="btn" href="#log">更新日志 <small>R2084</small></a>
       <a class="btn" href="#status">当前进度 <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">已发布：直装 NSP（自带游戏数据）</p>
@@ -196,7 +196,7 @@
   <div class="panel">
     <div class="row"><span>可玩序章（验收口径）</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub 主线</span><span class="v">33c3dc2d · origin/main</span></div>
+    <div class="row"><span>GitHub 主线</span><span class="v">640def4d · origin/main</span></div>
     <div class="row"><span>本地最新</span><span class="v">与 GitHub 同步</span></div>
     <div class="row"><span>实机帧率（New Game 场景）</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -273,6 +273,18 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-27 · R2084</div><h4>修复 NVN 插帧额外排队和首张图提前放行，补全真机显示统计</h4><p class="dim">640def4d</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2083</div><h4>合入 P0-01 驻留颜色绘制，保留小批次并验证矩阵、命令数和 NVN 双版</h4><p class="dim">bedd70a0</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2082</div><h4>接入 0c97e13 自适应插帧和 20 FPS，按 VI 回执验证 NVN 两个中间相位</h4><p class="dim">a436a8b7</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2081</div><h4>模型混合批次与蒙皮预检并行，验证 NVN 物理回退和主线开关</h4><p class="dim">cb4bd7f7</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2080</div><h4>完成 Switch P1 复审，修正姿态交接和网格剔除，保护道具容量并补齐同场景 GPU 验证</h4><p class="dim">9f88ccd4</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2079</div><h4>验收 Switch P1-01、P1-02、P1-03，区分实测结果和真机待测项</h4><p class="dim">02e01d4b</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2078</div><h4>只让中央公园内两组树木的中远景提前一档，保持近景和原始阴影</h4><p class="dim">9afe9ffc</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2077</div><h4>让 GPU 执行适配的环境 VRTX 偏移并复用原动效的重复采样</h4><p class="dim">704a0327</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2076</div><h4>把单片段 NPC 视觉姿态采样与层级矩阵交给 GPU，保留 CPU 消费并核对人口</h4><p class="dim">5c962a49</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2075</div><h4>让 GPU 插值发射器样本、复用相容分组并展开拖尾，分开记录预检等待</h4><p class="dim">ecb87a20</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2074</div><h4>补齐 P1-01 至 P1-03 的独立开关、人口采样口径与 NVN 分段追踪</h4><p class="dim">49a474bd</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2073</div><h4>补齐原版导弹发射与追踪、打击小队计量和脚本启动条件</h4><p class="dim">35fdcde3</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2072</div><h4>恢复徒步、地面载具和直升机的右摇杆回正，核对原版与 Mac 镜头</h4><p class="dim">33c3dc2d</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2071</div><h4>扩大 NVN 视点材质合批，核验逐行绘制、灯光和双版构建</h4><p class="dim">c822994b</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2070</div><h4>合入角色姿态并行和 NVN 颜色合批，核验夜间选灯与双版构建</h4><p class="dim">8c26ec82</p></div>
@@ -391,7 +403,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">更新于 2026-12-26 · 轮次 2072 · 交付 33c3dc2d
+        <div class="fine">更新于 2026-12-27 · 轮次 2084 · 交付 640def4d
         <div class="fine">源码暂不公开（已改用 NVN）· 目前以直装 NSP 发布</div>
       </div>
       <div>
