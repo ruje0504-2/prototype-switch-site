@@ -153,17 +153,17 @@
      <b>The engine is modernized</b>: parallel recording and task graphs, static-geometry batching, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite). An optional <b>lighting &amp; texture pack</b> is available (replacement textures + original lighting parameters/LUT, toggled independently).</p>
 
     <div class="chips">
-      <span class="chip">Round <b>2072</b></span>
-      <span class="chip">Commits <b>2217</b></span>
-      <span class="chip">Latest commit <b>33c3dc2d</b></span>
-      <span class="chip">Code size <b>1572k lines</b></span>
+      <span class="chip">Round <b>2084</b></span>
+      <span class="chip">Commits <b>2239</b></span>
+      <span class="chip">Latest commit <b>640def4d</b></span>
+      <span class="chip">Code size <b>1588k lines</b></span>
       
       <span class="chip">Backend <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
-      <a class="btn" href="#log">Changelog <small>R2072</small></a>
+      <a class="btn" href="#log">Changelog <small>R2084</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Released: direct-install NSP (game data included)</p>
@@ -197,7 +197,7 @@
   <div class="panel">
     <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub main</span><span class="v">33c3dc2d · origin/main</span></div>
+    <div class="row"><span>GitHub main</span><span class="v">640def4d · origin/main</span></div>
     <div class="row"><span>Latest local</span><span class="v">synced with GitHub</span></div>
     <div class="row"><span>Device FPS (New Game scene)</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -274,6 +274,18 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-27 · R2084</div><h4>Fix extra NVN interpolation queueing and early release of the first image; complete device display statistics</h4><p class="dim">640def4d</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2083</div><h4>Merge P0-01 resident colour draw; keep small batches; verify matrices, command counts and both NVN builds</h4><p class="dim">bedd70a0</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2082</div><h4>Adopt 0c97e13 adaptive interpolation and 20 FPS; verify two NVN intermediate phases against VI receipts</h4><p class="dim">a436a8b7</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2081</div><h4>Parallelize model mixed batching and skinning precheck; verify NVN physics fallback and mainline switches</h4><p class="dim">cb4bd7f7</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2080</div><h4>Complete Switch P1 review; fix pose handoff and mesh culling; protect prop capacity; add same-scene GPU verification</h4><p class="dim">9f88ccd4</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2079</div><h4>Accept Switch P1-01, P1-02, P1-03; separate measured results from pending device items</h4><p class="dim">02e01d4b</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2078</div><h4>Promote mid/far LOD of two tree groups in Central Park by one step; keep near view and original shadows</h4><p class="dim">9afe9ffc</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2077</div><h4>GPU-side adapted ambient VRTX offsets; reuse duplicate sampling in original effects</h4><p class="dim">704a0327</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2076</div><h4>Move single-segment NPC visual pose sampling and hierarchy matrices to GPU; keep CPU consumption and check population</h4><p class="dim">5c962a49</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2075</div><h4>GPU-interpolate emitter samples, reuse compatible groups and expand trails; record precheck waits separately</h4><p class="dim">ecb87a20</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2074</div><h4>Add independent toggles for P1-01 to P1-03, population sampling definition and NVN segmented tracing</h4><p class="dim">49a474bd</p></div>
+    <div class="ev"><div class="d">2026-12-27 · R2073</div><h4>Complete original missile launch/tracking, strike-team metering and script startup conditions</h4><p class="dim">35fdcde3</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2072</div><h4>Restore right-stick recentring on foot, ground vehicles and helicopters; verify original and Mac cameras</h4><p class="dim">33c3dc2d</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2071</div><h4>Expand NVN viewport material batching; verify per-line drawing, lights and both builds</h4><p class="dim">c822994b</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2070</div><h4>Merge character pose parallelism and NVN colour batching; verify night light selection and both builds</h4><p class="dim">8c26ec82</p></div>
@@ -392,7 +404,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-26 · Round 2072 · Delivery 33c3dc2d
+        <div class="fine">Updated 2026-12-27 · Round 2084 · Delivery 640def4d
         <div class="fine">Source not public for now (NVN) · direct-install NSP only</div>
       </div>
       <div>
