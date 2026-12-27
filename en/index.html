@@ -153,17 +153,17 @@
      <b>The engine is modernized</b>: parallel recording and task graphs, static-geometry batching, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite). An optional <b>lighting &amp; texture pack</b> is available (replacement textures + original lighting parameters/LUT, toggled independently).</p>
 
     <div class="chips">
-      <span class="chip">Round <b>2052</b></span>
-      <span class="chip">Commits <b>2141</b></span>
-      <span class="chip">Latest commit <b>a888671d</b></span>
-      <span class="chip">Code size <b>1557k lines</b></span>
+      <span class="chip">Round <b>2072</b></span>
+      <span class="chip">Commits <b>2217</b></span>
+      <span class="chip">Latest commit <b>33c3dc2d</b></span>
+      <span class="chip">Code size <b>1572k lines</b></span>
       
       <span class="chip">Backend <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
-      <a class="btn" href="#log">Changelog <small>R2052</small></a>
+      <a class="btn" href="#log">Changelog <small>R2072</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Released: direct-install NSP (game data included)</p>
@@ -197,7 +197,7 @@
   <div class="panel">
     <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub main</span><span class="v">a888671d · origin/main</span></div>
+    <div class="row"><span>GitHub main</span><span class="v">33c3dc2d · origin/main</span></div>
     <div class="row"><span>Latest local</span><span class="v">synced with GitHub</span></div>
     <div class="row"><span>Device FPS (New Game scene)</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -274,6 +274,26 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-26 · R2072</div><h4>Restore right-stick recentring on foot, ground vehicles and helicopters; verify original and Mac cameras</h4><p class="dim">33c3dc2d</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2071</div><h4>Expand NVN viewport material batching; verify per-line drawing, lights and both builds</h4><p class="dim">c822994b</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2070</div><h4>Merge character pose parallelism and NVN colour batching; verify night light selection and both builds</h4><p class="dim">8c26ec82</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2069</div><h4>Preserve work when rejecting pose-parallel re-entry; regress prologue</h4><p class="dim">9019af08</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2068</div><h4>Hand night light-selection to the colour main command buffer; verify light output</h4><p class="dim">092db12b</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2067</div><h4>Merge early character evaluation and NVN colour batching; fix driver reuse and complete cross-stage timing</h4><p class="dim">ae54d5fe</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2066</div><h4>Fix character-pool bones rejecting rifle and tank cannon hits; add prologue regressions</h4><p class="dim">97b9b165</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2065</div><h4>Fix NVN interpolation shader exceeding temp storage budget; check 651 generated images and log activation failures</h4><p class="dim">2f4c2778</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2064</div><h4>Add five-level brightness and two-layer motion interpolation; verify both NVN builds and recheck prologue dual-thread load</h4><p class="dim">d3628d36</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2063</div><h4>Merge GPU-Driven-Rendering; enable NVN frame-private depth records by default; verify both builds and 706 regressions</h4><p class="dim">a9b6fb71</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2062</div><h4>Fix Switch NVN large control flow and fence publish; add action, HUD, resource retire and audio regressions</h4><p class="dim">8311dd1e</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2061</div><h4>Fix Switch wall-run, reload across areas and sleep/resume; support external gamepads and verify both NVN builds</h4><p class="dim">a79794a4</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2060</div><h4>Record Switch material-constant reuse A/B on the same program and low-hit overhead</h4><p class="dim">97a3b238</p></div>
+    <div class="ev"><div class="d">2026-12-26 · R2059</div><h4>Merge reviewed Switch NVN scene/character-draw/physics optimizations; record host verification and pending device scope</h4><p class="dim">fcf58b90</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2058</div><h4>Finish in-game exit on Switch via system application controller; keep HOME and error handling</h4><p class="dim">5f7e3229</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2057</div><h4>Fix continuous block-load yield during fast area transitions on Switch; add road-height and handoff regressions</h4><p class="dim">3557ce21</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2056</div><h4>ArmadaOS universal installer compatible with previous builds and this round's HUD version</h4><p class="dim">e0fd153f</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2055</div><h4>Restore water tower signal, detonation prompt and side-event settlement timing/display</h4><p class="dim">0610f6b0</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2054</div><h4>Link scene upload diff regression to real parallel-record statistics</h4><p class="dim">33716f2b</p></div>
+    <div class="ev"><div class="d">2026-12-25 · R2053</div><h4>Restore standalone build of windowless NVN command recording and depth split regression</h4><p class="dim">2165acbe</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2052</div><h4>Allow browsing learned skills with right stick on upgrade page while keeping original purchase controls</h4><p class="dim">a888671d</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2051</div><h4>Validate per-voice gain and low-pass tails for audio instances separately; record audio track survey</h4><p class="dim">b97a638a</p></div>
     <div class="ev"><div class="d">2026-12-26 · R2050</div><h4>Restore city ambience after mission audio transitions and trace handoff on NVN</h4><p class="dim">54cac0b9</p></div>
@@ -372,7 +392,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-26 · Round 2052 · Delivery a888671d
+        <div class="fine">Updated 2026-12-26 · Round 2072 · Delivery 33c3dc2d
         <div class="fine">Source not public for now (NVN) · direct-install NSP only</div>
       </div>
       <div>
