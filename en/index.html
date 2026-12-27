@@ -187,6 +187,8 @@
       <p>Logo, main menu, save/load, popup, difficulty, legal clock, Extras cheat-code entry; 158 hardware-decoded movies and a Chinese patch.</p></div>
     <div class="card"><span class="k">EFFECTS</span><h3><i></i>Particles &amp; GPU skinning</h3>
       <p>GPU numerics/lifetime, PSTA/RAT/SPEM, four emit shapes, quad/indirect draw, Billboard archetypes; GPU skinning by default with CPU fallback.</p></div>
+    <div class="card"><span class="k">FRAME GEN</span><h3><i></i>Lightweight spatial CNN interpolation</h3>
+      <p>Submodule vk-frame-interpolation: coarse-to-fine motion estimation with occlusion layers, then a 1/4-resolution lightweight spatial CNN (2,184 parameters) chooses the visible motion layer, reference frame and detail restoration per pixel, with full-resolution synthesis; GPU-only, no CPU pixel work; 2×/3× and optional mixed precision. Switch 30→60.</p></div>
   </div>
 </section>
 
