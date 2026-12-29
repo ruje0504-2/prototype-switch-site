@@ -152,17 +152,17 @@
      <b>引擎已完成现代化改造</b>：并行录制与任务图、静态几何批处理、资源流送与内存回收。 另有 <b>ArmadaOS（arm64 Linux）</b> 版本（已测 KONKR Pocket FIT Elite / 骁龙 8 Elite）。 另提供<b>可选光影纹理包</b>（替换贴图 + 原版光照参数/颜色表，可独立开关）。</p>
 
     <div class="chips">
-      <span class="chip">轮次 <b>2092</b></span>
-      <span class="chip">提交 <b>2274</b></span>
-      <span class="chip">最新提交 <b>78304689</b></span>
-      <span class="chip">代码规模 <b>159.2 万行</b></span>
+      <span class="chip">轮次 <b>2096</b></span>
+      <span class="chip">提交 <b>2278</b></span>
+      <span class="chip">最新提交 <b>b42a1fc6</b></span>
+      <span class="chip">代码规模 <b>161.5 万行</b></span>
       
       <span class="chip">后端 <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">下载与安装 <small>NSP</small></a>
-      <a class="btn" href="#log">更新日志 <small>R2092</small></a>
+      <a class="btn" href="#log">更新日志 <small>R2096</small></a>
       <a class="btn" href="#status">当前进度 <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">已发布：直装 NSP（自带游戏数据）</p>
@@ -187,7 +187,7 @@
     <div class="card"><span class="k">EFFECTS</span><h3><i></i>粒子与 GPU 蒙皮</h3>
       <p>GPU 数值/寿命、PSTA/RAT/SPEM、四形状发射、quad/间接绘制、Billboard 原型；默认 GPU 蒙皮与 CPU 回退。</p></div>
     <div class="card"><span class="k">FRAME GEN</span><h3><i></i>轻量空间 CNN 插帧</h3>
-      <p>插帧子模块 vk-frame-interpolation：粗到细运动估计 + 遮挡分层，1/4 分辨率轻量空间 CNN（2,184 参数）逐像素判定可见运动层、参考帧与细节恢复，全分辨率合成；GPU 运算、无 CPU 像素处理，支持 2×/3× 与可选混合精度。Switch 30→60。</p></div>
+      <p>插帧子模块 vk-frame-interpolation：粗到细运动估计 + 遮挡分层，1/4 分辨率轻量空间 CNN（2,184 参数）逐像素判定可见运动层、参考帧与细节恢复，全分辨率合成；GPU 运算、无 CPU 像素处理，支持 2×/3× 与可选混合精度。Switch 30→60（默认关闭，可在设置中开启）。</p></div>
   </div>
 </section>
 
@@ -198,7 +198,7 @@
   <div class="panel">
     <div class="row"><span>可玩序章（验收口径）</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub 主线</span><span class="v">78304689 · origin/main</span></div>
+    <div class="row"><span>GitHub 主线</span><span class="v">b42a1fc6 · origin/main</span></div>
     <div class="row"><span>本地最新</span><span class="v">与 GitHub 同步</span></div>
     <div class="row"><span>实机帧率（New Game 场景）</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -275,6 +275,10 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-28 · R2096</div><h4>按技能实际核心标记补齐升级页长按键与说明遮挡回归</h4><p class="dim">b42a1fc6</p></div>
+    <div class="ev"><div class="d">2026-12-28 · R2095</div><h4>修复 Switch 升级页隐匿吸收等技能的末尾按键被核心栏遮挡</h4><p class="dim">9169a66c</p></div>
+    <div class="ev"><div class="d">2026-12-28 · R2094</div><h4>Switch NVN .72 修复启动调频闪退，恢复原生 30 帧低画质并关闭默认插帧</h4><p class="dim">97d993ce</p></div>
+    <div class="ev"><div class="d">2026-12-28 · R2093</div><h4>Switch NVN .71 恢复原生掌机 460.8 和 1600 MHz 档位申请</h4><p class="dim">148860e4</p></div>
     <div class="ev"><div class="d">2026-12-27 · R2092</div><h4>Switch NVN .70 撤回原生 30 帧覆盖，菜单影片和实时过场跟随双倍插帧</h4><p class="dim">78304689</p></div>
     <div class="ev"><div class="d">2026-12-27 · R2091</div><h4>Switch NVN .69 优化持续移动合批和插帧，统一过场节奏</h4><p class="dim">a755bc48</p></div>
     <div class="ev"><div class="d">2026-12-27 · R2090</div><h4>Switch NVN 固定双倍插帧与 50% 性能档，视频菜单新增动态分辨率开关</h4><p class="dim">c00f5b5f</p></div>
@@ -413,7 +417,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">更新于 2026-12-27 · 轮次 2092 · 交付 78304689
+        <div class="fine">更新于 2026-12-28 · 轮次 2096 · 交付 b42a1fc6
         <div class="fine">源码暂不公开（已改用 NVN）· 目前以直装 NSP 发布</div>
       </div>
       <div>
