@@ -153,17 +153,17 @@
      <b>The engine is modernized</b>: parallel recording and task graphs, static-geometry batching, resource streaming and memory reclamation. An <b>ArmadaOS (arm64 Linux)</b> build is also available (tested on KONKR Pocket FIT Elite / Snapdragon 8 Elite). An optional <b>lighting &amp; texture pack</b> is available (replacement textures + original lighting parameters/LUT, toggled independently).</p>
 
     <div class="chips">
-      <span class="chip">Round <b>2092</b></span>
-      <span class="chip">Commits <b>2274</b></span>
-      <span class="chip">Latest commit <b>78304689</b></span>
-      <span class="chip">Code size <b>1592k lines</b></span>
+      <span class="chip">Round <b>2096</b></span>
+      <span class="chip">Commits <b>2278</b></span>
+      <span class="chip">Latest commit <b>b42a1fc6</b></span>
+      <span class="chip">Code size <b>1615k lines</b></span>
       
       <span class="chip">Backend <b>NVN</b></span>
     </div>
 
     <div class="cta">
       <a class="btn primary" href="#install">Download &amp; Install <small>NSP</small></a>
-      <a class="btn" href="#log">Changelog <small>R2092</small></a>
+      <a class="btn" href="#log">Changelog <small>R2096</small></a>
       <a class="btn" href="#status">Progress <small>~99%</small></a>
     </div>
     <p class="fine" style="margin-top:14px">Released: direct-install NSP (game data included)</p>
@@ -188,7 +188,7 @@
     <div class="card"><span class="k">EFFECTS</span><h3><i></i>Particles &amp; GPU skinning</h3>
       <p>GPU numerics/lifetime, PSTA/RAT/SPEM, four emit shapes, quad/indirect draw, Billboard archetypes; GPU skinning by default with CPU fallback.</p></div>
     <div class="card"><span class="k">FRAME GEN</span><h3><i></i>Lightweight spatial CNN interpolation</h3>
-      <p>Submodule vk-frame-interpolation: coarse-to-fine motion estimation with occlusion layers, then a 1/4-resolution lightweight spatial CNN (2,184 parameters) chooses the visible motion layer, reference frame and detail restoration per pixel, with full-resolution synthesis; GPU-only, no CPU pixel work; 2×/3× and optional mixed precision. Switch 30→60.</p></div>
+      <p>Submodule vk-frame-interpolation: coarse-to-fine motion estimation with occlusion layers, then a 1/4-resolution lightweight spatial CNN (2,184 parameters) chooses the visible motion layer, reference frame and detail restoration per pixel, with full-resolution synthesis; GPU-only, no CPU pixel work; 2×/3× and optional mixed precision. Switch 30→60 (off by default; enable in settings).</p></div>
   </div>
 </section>
 
@@ -199,7 +199,7 @@
   <div class="panel">
     <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub main</span><span class="v">78304689 · origin/main</span></div>
+    <div class="row"><span>GitHub main</span><span class="v">b42a1fc6 · origin/main</span></div>
     <div class="row"><span>Latest local</span><span class="v">synced with GitHub</span></div>
     <div class="row"><span>Device FPS (New Game scene)</span><span class="v">30–120 FPS</span></div>
   </div>
@@ -276,6 +276,10 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-28 · R2096</div><h4>Add long-press and description occlusion regressions on upgrade page using actual skill core markers</h4><p class="dim">b42a1fc6</p></div>
+    <div class="ev"><div class="d">2026-12-28 · R2095</div><h4>Fix trailing key prompt of stealth-absorb skills hidden by core bar on Switch upgrade page</h4><p class="dim">9169a66c</p></div>
+    <div class="ev"><div class="d">2026-12-28 · R2094</div><h4>Switch NVN .72: fix clock boost startup crash, restore native 30 fps low quality, disable default interpolation</h4><p class="dim">97d993ce</p></div>
+    <div class="ev"><div class="d">2026-12-28 · R2093</div><h4>Switch NVN .71: restore native handheld 460.8 and 1600 MHz clock requests</h4><p class="dim">148860e4</p></div>
     <div class="ev"><div class="d">2026-12-27 · R2092</div><h4>Switch NVN .70: drop the native 30 fps override; menu movies and real-time cutscenes follow 2x interpolation</h4><p class="dim">78304689</p></div>
     <div class="ev"><div class="d">2026-12-27 · R2091</div><h4>Switch NVN .69: optimize continuous-motion batching and interpolation; unify cutscene pacing</h4><p class="dim">a755bc48</p></div>
     <div class="ev"><div class="d">2026-12-27 · R2090</div><h4>Switch NVN: fixed 2x interpolation and 50% performance tier; add dynamic-resolution toggle in video menu</h4><p class="dim">c00f5b5f</p></div>
@@ -414,7 +418,7 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-27 · Round 2092 · Delivery 78304689
+        <div class="fine">Updated 2026-12-28 · Round 2096 · Delivery b42a1fc6
         <div class="fine">Source not public for now (NVN) · direct-install NSP only</div>
       </div>
       <div>
