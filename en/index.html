@@ -154,11 +154,11 @@
 
     <div class="chips">
       <span class="chip">Round <b>2104</b></span>
-      <span class="chip">Commits <b>2486</b></span>
-      <span class="chip">Latest commit <b>4eedd8bc</b></span>
+      <span class="chip">Commits <b>2515</b></span>
+      <span class="chip">Latest commit <b>d1e7919b</b></span>
       
       
-      <span class="chip">Code size <b>1641k lines</b></span>
+      <span class="chip">Code size <b>1645k lines</b></span>
       
       <span class="chip">Backend <b>NVN</b></span>
     </div>
@@ -201,7 +201,7 @@
   <div class="panel">
     <div class="row"><span>Playable prologue (acceptance bar)</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub main</span><span class="v">4eedd8bc · main</span></div>
+    <div class="row"><span>GitHub main</span><span class="v">d1e7919b · main</span></div>
     
     <div class="row"><span>Latest local</span><span class="v">synced with GitHub</span></div>
     <div class="row"><span>Device FPS (New Game scene)</span><span class="v">30–120 FPS</span></div>
@@ -264,7 +264,7 @@
     <p>No. It is a native ARM64 program with custom NVN/Vulkan renderers, resource parsers and game logic; the direct-install NSP ships with game data. Unlike Wine / Box64 / FEX compatibility layers.</p></details>
 
   <details><summary>Will the source be released? Is a PC version planned?</summary>
-    <p>The project has switched to <b>NVN</b> (Nintendo's proprietary graphics API, subject to NDA), so the source is <b>not public for now</b>. A PC version is not planned; distribution is a direct-install NSP for Switch.</p></details>
+    <p>The source will later be published at <a href="https://github.com/ruje0504-2/prototype-runtime" target="_blank" rel="noopener">github.com/ruje0504-2/prototype-runtime</a> as a <b>NVN-free</b> version; the NVN parts (Nintendo's proprietary graphics API, subject to NDA) stay closed. A PC version is not planned; distribution is a direct-install NSP for Switch.</p></details>
 
   <details><summary>Cheat code?</summary>
     <p><b style="color:var(--bone)">↑↑↑↑↑↑↑↑</b> (press Up × 8) — invincibility mode.</p></details>
@@ -279,6 +279,8 @@
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> Recent updates</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-31 · follow-up batch</div><h4>P0-19/20/21 follow-ups and ARMADA-P0-1/2</h4>
+      <p class="dim">Night and lit transparent model rows now select lights and write constants on record threads #2/#3; P0-20 emitter lookup by address, light validation via failure count, collision SFX patches decode only the used pins; P0-21 stale triangle answers and GPU solve reclaim; ARMADA-P0-1/P0-2 size the worker pool from the inherited CPU affinity set and pick performance cores; fix exit when retracting whipfist while moving or effects referencing old skeleton joints after form retraction.</p></div>
     <div class="ev"><div class="d">2026-12-31 · NVN .77/.78</div><h4>P0-12/13/19/20/21 optimizations and NVN 1.0.0.78 delivery</h4>
       <p class="dim">P0-19 per-line opaque/depth preparation, sorting and recording (PROTO_FEATURE_NVN_COMMAND_BLOCKS, default 3 on Switch); P0-20 diagnostic services and object prefetch; P0-21 splits constraint solving into smaller batches; P0-12/13 requires rebuilding nvn.bank with the official compiler; Switch NVN 1.0.0.78 (v5308416) and the ArmadaOS official build are written to SD; Switch gains await same-scene comparison.</p></div>
     <div class="ev"><div class="d">2026-12-30 · R2104</div><h4>Register Switch .77 and ArmadaOS official skill-browsing delivery and follow-up upgrade baseline</h4><p class="dim">93de5ae0</p></div>
@@ -433,8 +435,8 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">Updated 2026-12-31 · Round 2104 · Delivery 4eedd8bc
-        <div class="fine">Source not public for now (NVN) · direct-install NSP only</div>
+        <div class="fine">Updated 2026-12-31 · Round 2104 · Delivery d1e7919b
+        <div class="fine">NVN-free source to be published at prototype-runtime · direct-install NSP only</div>
       </div>
       <div>
         <div class="fine">Rendering: NVN (Switch) / Vulkan (ArmadaOS) · Platform: libnx · Video: FFmpeg</div>
