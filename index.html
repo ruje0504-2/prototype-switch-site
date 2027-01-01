@@ -153,11 +153,11 @@
 
     <div class="chips">
       <span class="chip">轮次 <b>2104</b></span>
-      <span class="chip">提交 <b>2486</b></span>
-      <span class="chip">最新提交 <b>4eedd8bc</b></span>
+      <span class="chip">提交 <b>2515</b></span>
+      <span class="chip">最新提交 <b>d1e7919b</b></span>
       
       
-      <span class="chip">代码规模 <b>164.1 万行</b></span>
+      <span class="chip">代码规模 <b>164.5 万行</b></span>
       
       <span class="chip">后端 <b>NVN</b></span>
     </div>
@@ -200,7 +200,7 @@
   <div class="panel">
     <div class="row"><span>可玩序章（验收口径）</span><span class="v">~99%</span></div>
     <div class="bar"><i></i></div>
-    <div class="row"><span>GitHub 主线</span><span class="v">4eedd8bc · main</span></div>
+    <div class="row"><span>GitHub 主线</span><span class="v">d1e7919b · main</span></div>
     
     <div class="row"><span>本地最新</span><span class="v">与 GitHub 同步</span></div>
     <div class="row"><span>实机帧率（New Game 场景）</span><span class="v">30–120 FPS</span></div>
@@ -272,12 +272,14 @@
     <p>不是。它是 ARM64 原生程序：自写 NVN/Vulkan 渲染器、自写资源解析、自写游戏逻辑；直装 NSP 自带游戏数据。与 Wine/Box64/FEX 的兼容层方案完全不同。</p></details>
 
   <details><summary>会公开源码吗？会出 PC 版吗？</summary>
-    <p>已切换到 <b>NVN</b>（任天堂专有图形 API，受 NDA 约束），源码<b>暂不公开</b>。PC 版不在计划内；分发形式为 Switch 用的直装 NSP。</p></details>
+    <p>源码后续将在 <a href="https://github.com/ruje0504-2/prototype-runtime" target="_blank" rel="noopener">github.com/ruje0504-2/prototype-runtime</a> 发布<b>不含 NVN</b> 的版本；NVN 部分（任天堂专有图形 API，受 NDA 约束）不公开。PC 版不在计划内；分发形式为 Switch 用的直装 NSP。</p></details>
 </section>
 
 <section class="wrap pad" id="log">
   <h2 class="h2"><span class="n">05</span> 最近更新</h2>
                     <div class="tl">
+    <div class="ev"><div class="d">2026-12-31 · 后续批次</div><h4>P0-19/20/21 后续与 ARMADA-P0-1/2</h4>
+      <p class="dim">夜间和带灯组透明模型行的选灯与常量改由录制线程 #2/#3 写；P0-20 发声体按地址查找、灯光校验改看失败计数、碰撞音效 patch 仅解码用到的 pin；P0-21 三角形检测迟到答案与 GPU 求解收回；ARMADA-P0-1/P0-2 按 CPU 允许集合计算工作线程池容量并选择高性能核心；修复移动中收回鞭拳/收回形态后特效引用旧骨架关节导致退出。</p></div>
     <div class="ev"><div class="d">2026-12-31 · NVN .77/.78</div><h4>P0-12/13/19/20/21 优化与 NVN 1.0.0.78 交付</h4>
       <p class="dim">P0-19 不透明/深度逐行准备、排序与录制（PROTO_FEATURE_NVN_COMMAND_BLOCKS，Switch 默认 3）；P0-20 诊断服务与对象预取；P0-21 约束求解拆分小批次；P0-12/13 需官方编译器重建 nvn.bank；Switch NVN 1.0.0.78（v5308416）与 ArmadaOS 正式版已写入 SD，Switch 收益待同场对照。</p></div>
     <div class="ev"><div class="d">2026-12-30 · R2104</div><h4>登记 Switch .77 和 ArmadaOS 正式版技能浏览交付及后续升级基线</h4><p class="dim">93de5ae0</p></div>
@@ -432,8 +434,8 @@
     <div class="flex">
       <div>
         <div><b style="color:var(--bone)">PROTOTYPE / SWITCH</b> · Native Horizon reimplementation</div>
-        <div class="fine">更新于 2026-12-31 · 轮次 2104 · 交付 4eedd8bc
-        <div class="fine">源码暂不公开（已改用 NVN）· 目前以直装 NSP 发布</div>
+        <div class="fine">更新于 2026-12-31 · 轮次 2104 · 交付 d1e7919b
+        <div class="fine">不含 NVN 的源码后续发布：prototype-runtime · 目前以直装 NSP 发布</div>
       </div>
       <div>
         <div class="fine">渲染：NVN（Switch）/ Vulkan（ArmadaOS）· 平台：libnx · 视频：FFmpeg</div>
